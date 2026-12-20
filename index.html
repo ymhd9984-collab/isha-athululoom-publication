@@ -1,0 +1,2192 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Isha-athululoom Publication &amp; Academy – إشاعة العلوم</title>
+<meta name="description" content="Isha-athululoom Publication & Academy: Islamic astronomy kitabs, video classes, a Hijri–Malayalam–English–Julian date converter and moon phase study.">
+<link rel="canonical" href="https://ymhd9984-collab.github.io/isha-athululoom-publication/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#06130f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310b981'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='white' font-family='serif'%3E%D8%A5%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Isha-athululoom Publication &amp; Academy">
+<meta property="og:title" content="Isha-athululoom Publication &amp; Academy – إشاعة العلوم">
+<meta property="og:description" content="Isha-athululoom Publication & Academy: Islamic astronomy kitabs, video classes, a Hijri–Malayalam–English–Julian date converter and moon phase study.">
+<meta property="og:url" content="https://ymhd9984-collab.github.io/isha-athululoom-publication/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Isha-athululoom Publication & Academy", "alternateName": ["Isha-athululoom Publication", "Ishathul Uloom", "إشاعة العلوم", "ഇഷാഅത്തുൽ ഉലൂം"], "url": "https://ymhd9984-collab.github.io/isha-athululoom-publication/", "inLanguage": ["en", "ml", "ar"], "description": "Isha-athululoom Publication & Academy: Islamic astronomy kitabs, video classes, a Hijri–Malayalam–English–Julian date converter and moon phase study."}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0f1715;
+    --card: #182320;
+    --card-2: #1f2d29;
+    --text: #f0f4f2;
+    --muted: #9eb3ac;
+    --primary: #10b981;
+    --primary-dark: #059669;
+    --accent: #f59e0b;
+    --border: #2a3d37;
+    --danger: #ef4444;
+  }
+  body.light-mode {
+    --bg: #f4f7f6;
+    --card: #ffffff;
+    --card-2: #e9f0ed;
+    --text: #111c19;
+    --muted: #526660;
+    --primary: #059669;
+    --primary-dark: #047857;
+    --accent: #d97706;
+    --border: #d1ddd9;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+  body { background: var(--bg); color: var(--text); min-height: 100vh; padding-bottom: 84px; transition: background 0.2s, color 0.2s; }
+  
+  header {
+    position: sticky; top: 0; z-index: 40;
+    background: var(--card); border-bottom: 1px solid var(--border);
+    padding: 12px 16px; display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; cursor: pointer; user-select: none; }
+  .logo-box {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-weight: 800; font-size: 18px;
+  }
+  .brand-text h1 { font-size: 16px; font-weight: 700; line-height: 1.2; }
+  .brand-text span { font-size: 11px; color: var(--muted); display: block; }
+  .theme-btn {
+    background: var(--card-2); color: var(--text); border: 1px solid var(--border);
+    padding: 7px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+
+  main { max-width: 600px; margin: 0 auto; padding: 14px; }
+  .section { display: none; }
+  .section.active { display: block; }
+
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 14px; margin-bottom: 14px;
+  }
+  .card-title { font-size: 15px; font-weight: 700; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
+  .badge { background: var(--card-2); color: var(--primary); padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; }
+  .sync-pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 11px; padding: 4px 10px; border-radius: 20px;
+    background: var(--card-2); color: var(--muted); border: 1px solid var(--border);
+    margin-bottom: 10px;
+  }
+  .sync-pill.live { color: #10b981; border-color: rgba(16, 185, 129, 0.4); }
+
+  input, select, textarea {
+    width: 100%; background: var(--card-2); color: var(--text);
+    border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px;
+    font-size: 14px; outline: none; margin-bottom: 8px;
+  }
+  input:focus, select:focus, textarea:focus { border-color: var(--primary); }
+  .btn {
+    background: var(--primary); color: #fff; border: none;
+    padding: 10px 14px; border-radius: 10px; font-size: 13px; font-weight: 600;
+    cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  }
+  .btn-secondary { background: var(--card-2); color: var(--text); border: 1px solid var(--border); }
+  .btn-danger { background: var(--danger); color: #fff; }
+  .btn-sm { padding: 6px 10px; font-size: 12px; }
+  .row { display: flex; gap: 8px; }
+  .row > * { flex: 1; }
+
+  .kitab-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .kitab-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; overflow: hidden; display: flex; flex-direction: column;
+  }
+  .kitab-cover {
+    height: 130px; background: linear-gradient(135deg, #065f46, #047857);
+    display: flex; align-items: center; justify-content: center; padding: 12px;
+    text-align: center; color: #fff; font-weight: 700; font-size: 14px;
+    background-size: cover; background-position: center;
+  }
+  .kitab-body { padding: 10px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+  .kitab-title { font-size: 13px; font-weight: 700; margin-bottom: 4px; }
+  .kitab-sub { font-size: 11px; color: var(--muted); margin-bottom: 8px; }
+
+  .video-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 12px; margin-bottom: 12px;
+  }
+  .video-frame {
+    width: 100%; aspect-ratio: 16/9; border-radius: 10px; border: none;
+    background: #000; margin-top: 8px;
+  }
+
+  .date-result {
+    background: var(--card-2); border: 1px solid var(--border);
+    padding: 10px 12px; border-radius: 10px; font-size: 15px;
+    font-weight: 700; color: var(--accent); text-align: center;
+  }
+  .helper-text { font-size: 12px; color: var(--muted); line-height: 1.5; margin-top: 6px; }
+
+  nav.bottom-nav {
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+    background: var(--card); border-top: 1px solid var(--border);
+    display: flex; justify-content: space-around; padding: 8px 4px;
+  }
+  .nav-item {
+    background: none; border: none; color: var(--muted);
+    display: flex; flex-direction: column; align-items: center; gap: 3px;
+    font-size: 11px; font-weight: 600; padding: 4px 12px; border-radius: 10px; cursor: pointer;
+  }
+  .nav-item.active { color: var(--primary); background: var(--card-2); }
+  .nav-icon { font-size: 18px; }
+
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.75); z-index: 50;
+    display: none; align-items: center; justify-content: center; padding: 16px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-box {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 16px; width: 100%; max-width: 480px; max-height: 88vh;
+    overflow-y: auto; padding: 16px;
+  }
+  .toast {
+    position: fixed; bottom: 80px; left: 50%; transform: translateX(-50%);
+    background: var(--primary); color: #fff; padding: 8px 16px; border-radius: 20px;
+    font-size: 12px; font-weight: 600; z-index: 60; display: none;
+  }
+
+  /* Smooth animations & interactive polish */
+  @keyframes fadeSlideUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulseGlow {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.25); }
+    50% { box-shadow: 0 0 18px 2px rgba(16, 185, 129, 0.18); }
+  }
+  .section.active .card,
+  .section.active .kitab-card,
+  .section.active .video-card {
+    animation: fadeSlideUp 0.28s ease-out both;
+  }
+  .btn {
+    transition: transform 0.14s ease, filter 0.18s ease, background 0.18s ease;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn:hover { filter: brightness(1.06); }
+  .kitab-card, .video-card, .card {
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .kitab-card:hover, .video-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--primary);
+  }
+  .today-share-card {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.16), rgba(245, 158, 11, 0.12));
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    animation: fadeSlideUp 0.3s ease-out both, pulseGlow 4s infinite ease-in-out;
+  }
+  .today-share-lines {
+    font-size: 13px;
+    line-height: 1.65;
+    margin: 8px 0 12px;
+    color: var(--text);
+  }
+  .playlist-badge {
+    display: inline-block;
+    background: rgba(245, 158, 11, 0.16);
+    color: var(--accent);
+    border: 1px solid rgba(245, 158, 11, 0.35);
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .playlist-item-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 10px;
+    border-radius: 8px;
+    background: var(--card-2);
+    border: 1px solid var(--border);
+    margin-bottom: 6px;
+    font-size: 12px;
+  }
+
+  /* ===== Class playlists: icon grid + player ===== */
+  .pl-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px 10px; padding: 4px 2px 12px; }
+  @media (max-width: 340px) { .pl-grid { grid-template-columns: repeat(3, 1fr); } }
+  .pl-tile { background: none; border: none; color: var(--text); cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 0; -webkit-tap-highlight-color: transparent; }
+  .pl-tile:active .pl-icon { transform: scale(0.93); }
+  .pl-icon { width: 100%; max-width: 84px; aspect-ratio: 1 / 1; border-radius: 24%; display: flex; align-items: center; justify-content: center; font-size: 34px; line-height: 1; color: #fff; font-weight: 800; box-shadow: 0 4px 12px rgba(0,0,0,0.25); transition: transform 0.14s ease; }
+  .pl-name { font-size: 12px; font-weight: 600; text-align: center; line-height: 1.3; width: 100%; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; word-break: break-word; }
+  .pl-empty { grid-column: 1 / -1; text-align: center; color: var(--muted); font-size: 13px; padding: 24px 8px; }
+  .pl-detail-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .pl-detail-head .pl-icon { width: 44px; max-width: 44px; font-size: 22px; box-shadow: none; flex-shrink: 0; }
+  .pl-detail-title { font-size: 16px; font-weight: 800; line-height: 1.3; min-width: 0; word-break: break-word; }
+  .pl-player { width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 14px; overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center; color: #c7d2cf; }
+  .pl-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .pl-player-ph { display: flex; flex-direction: column; align-items: center; gap: 8px; background: none; border: none; color: inherit; font-size: 13px; cursor: pointer; padding: 12px; text-align: center; }
+  .pl-player-ph .pl-play { width: 56px; height: 56px; border-radius: 50%; background: var(--primary); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 24px; }
+  .pl-now { font-size: 14px; font-weight: 700; margin: 10px 2px 12px; line-height: 1.4; }
+  .pl-lesson { display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; margin-bottom: 8px; cursor: pointer; text-align: left; width: 100%; color: var(--text); font-size: 13px; font-weight: 600; }
+  .pl-lesson.playing { border-color: var(--primary); background: var(--card-2); }
+  .pl-lesson-ic { width: 30px; height: 30px; border-radius: 50%; background: var(--card-2); display: flex; align-items: center; justify-content: center; font-size: 12px; color: var(--primary); flex-shrink: 0; }
+  .pl-lesson.playing .pl-lesson-ic { background: var(--primary); color: #fff; }
+  .pl-pick-grid { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; margin-bottom: 8px; }
+  .pl-pick { aspect-ratio: 1 / 1; border-radius: 10px; border: 2px solid var(--border); background: var(--card-2); color: var(--text); font-size: 18px; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0; }
+  .pl-pick.sel { border-color: var(--primary); background: rgba(16, 185, 129, 0.18); }
+  .pl-color-grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 6px; margin-bottom: 10px; }
+  .pl-swatch { aspect-ratio: 1 / 1; border-radius: 50%; border: 3px solid transparent; cursor: pointer; padding: 0; }
+  .pl-swatch.sel { border-color: var(--text); }
+  .pl-preview-row { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+  .pl-preview-row .pl-icon { width: 64px; max-width: 64px; font-size: 28px; }
+
+  /* ===== Redesign layer ===== */
+  :root { --bg:#06130f; --card:#0e211b; --card-2:#143027; --text:#eef7f3; --muted:#8fb0a4; --primary:#12c58e; --primary-dark:#0a9a6e; --accent:#f5b83d; --border:rgba(255,255,255,0.08); }
+  body.light-mode { --bg:#eef5f2; --card:#ffffff; --card-2:#e6f0ec; --text:#0b1f19; --muted:#55706a; --primary:#0a9a6e; --primary-dark:#07795a; --accent:#c98a0b; --border:rgba(10,40,30,0.10); }
+  body { background: radial-gradient(1200px 500px at 50% -10%, rgba(18,197,142,0.14), transparent 60%), var(--bg); padding-bottom: 104px; }
+  .ar { font-family: 'Amiri','Noto Naskh Arabic','Traditional Arabic',serif; direction: rtl; }
+  header { background: color-mix(in srgb, var(--bg) 80%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); position: sticky; top: 0; z-index: 30; }
+  .logo-box { border-radius: 14px; box-shadow: 0 6px 18px rgba(18,197,142,0.35); font-family: 'Amiri',serif; font-size: 22px; }
+  .card, .kitab-card, .video-card { border-radius: 20px; box-shadow: 0 8px 24px rgba(0,0,0,0.18); }
+  .btn { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); border-radius: 12px; }
+  .btn-secondary { background: var(--card-2); }
+  input, select, textarea { border-radius: 12px; }
+  nav.bottom-nav { left: 12px; right: 12px; bottom: 12px; width: auto; border: 1px solid var(--border); border-radius: 24px; background: color-mix(in srgb, var(--card) 88%, transparent); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: 0 10px 30px rgba(0,0,0,0.35); padding: 6px; }
+  .nav-item { border-radius: 18px; flex: 1; gap: 1px; padding: 6px 2px; }
+  .nav-item span:last-child { font-size: 11px; font-weight: 700; }
+  .nav-item small { font-family: 'Amiri',serif; font-size: 11px; opacity: 0.75; line-height: 1; }
+  .nav-item.active { background: linear-gradient(135deg, rgba(18,197,142,0.28), rgba(245,184,61,0.16)); color: var(--primary); }
+  .kitab-grid { gap: 14px; }
+  .kitab-cover { background-color: #0f766e; background-image: linear-gradient(145deg, #12c58e, #0f4c5c); background-size: cover; background-position: center; color: #fff; font-weight: 800; text-shadow: 0 2px 8px rgba(0,0,0,0.4); }
+  .kitab-btns { display: flex; gap: 6px; }
+  .kitab-btns .btn { flex: 1; }
+  .sec-head { display: flex; align-items: baseline; gap: 8px; margin: 18px 2px 10px; font-weight: 800; font-size: 16px; }
+  .sec-head .ar { color: var(--accent); font-size: 18px; }
+  .sec-head button { margin-left: auto; background: none; border: none; color: var(--primary); font-weight: 700; font-size: 12px; cursor: pointer; }
+
+  .hero { position: relative; overflow: hidden; border-radius: 26px; padding: 18px; color: #fff; background: linear-gradient(145deg, #0b8f6a 0%, #0f4c5c 60%, #14304a 100%); box-shadow: 0 14px 34px rgba(10,120,90,0.35); }
+  .hero::before { content: ''; position: absolute; inset: 0; opacity: 0.16; background: conic-gradient(from 0deg at 50% 50%, #fff 0 8deg, transparent 8deg 45deg) 0 0 / 70px 70px; }
+  .hero > * { position: relative; }
+  .hero-top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .hero-greet { font-size: 20px; font-weight: 800; }
+  .hero-ar { font-size: 20px; color: #ffe7a8; margin-top: 2px; }
+  .hero-moon { font-size: 30px; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.3)); }
+  .hero-date { margin-top: 16px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.18); border-radius: 18px; padding: 12px 14px; }
+  .hd-ar { font-size: 28px; font-weight: 700; line-height: 1.3; }
+  .hd-ml { font-size: 13px; opacity: 0.9; margin-top: 2px; }
+  .hd-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; font-size: 12px; }
+  .hd-row span { background: rgba(0,0,0,0.22); border-radius: 20px; padding: 3px 10px; }
+  .quick { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 16px; }
+  .quick button { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 12px 4px 10px; color: var(--text); cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; box-shadow: 0 6px 16px rgba(0,0,0,0.15); }
+  .quick .qi { font-size: 24px; } .quick b { font-size: 12px; } .quick .ar { font-size: 13px; color: var(--accent); }
+  .stats { display: flex; gap: 8px; margin-top: 14px; }
+  .stats div { flex: 1; text-align: center; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 8px 4px; font-size: 11px; color: var(--muted); }
+  .stats b { display: block; font-size: 20px; color: var(--primary); }
+  .hscroll { display: flex; gap: 12px; overflow-x: auto; padding: 2px 2px 10px; scrollbar-width: none; }
+  .hscroll::-webkit-scrollbar { display: none; }
+  .hk { flex: 0 0 112px; background: none; border: none; color: var(--text); text-align: left; cursor: pointer; }
+  .hk .kitab-cover { height: 148px; border-radius: 16px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px; font-size: 13px; box-shadow: 0 8px 20px rgba(0,0,0,0.3); }
+  .hk div.t { font-size: 12px; font-weight: 700; margin-top: 6px; line-height: 1.3; }
+  .home-empty { color: var(--muted); font-size: 12px; padding: 6px 2px 10px; }
+
+  #splash { position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center; background: #06130f; transition: opacity 0.6s ease, visibility 0.6s; }
+  #splash.hide { opacity: 0; visibility: hidden; }
+  .sp-word { display: flex; align-items: center; justify-content: center; direction: rtl; font-size: 64px; line-height: 1.7; color: #f5d98a; white-space: nowrap; text-shadow: 0 0 28px rgba(245,184,61,0.35); }
+  .sp-alif { display: inline-block; flex: none; opacity: 0; }
+  .sp-rest { display: inline-block; flex: none; width: var(--rw, auto); clip-path: inset(-30% -5% -30% 100%); }
+  #splash.go .sp-alif { animation: spAlifIn 0.4s ease forwards, spAlifBig 0.9s ease 3.6s forwards; }
+  #splash.go .sp-rest { animation: spRest 4.2s cubic-bezier(.45,.05,.3,1) 0.3s forwards; }
+  @keyframes spAlifIn { to { opacity: 1; } }
+  @keyframes spAlifBig { to { transform: scale(1.35); text-shadow: 0 0 40px rgba(245,184,61,0.6); } }
+  /* write right -> left (from the alif), then flow back into the alif, which stays alone */
+  @keyframes spRest {
+    0%   { clip-path: inset(-30% -5% -30% 100%); width: var(--rw); }
+    43%  { clip-path: inset(-30% -5% -30% -5%);  width: var(--rw); }
+    52%  { clip-path: inset(-30% -5% -30% -5%);  width: var(--rw); }
+    80%  { clip-path: inset(-30% -5% -30% 100%); width: var(--rw); }
+    100% { clip-path: inset(-30% -5% -30% 100%); width: 0; }
+  }
+  .quick { grid-template-columns: repeat(3, 1fr); }
+
+  /* ===== Astronomy / Hijri animations ===== */
+  .starbg::before { content: ''; position: absolute; inset: 0; pointer-events: none; animation: twinkle 4s ease-in-out infinite alternate;
+    background: radial-gradient(1.5px 1.5px at 10% 20%, #fff, transparent), radial-gradient(1px 1px at 30% 72%, #fff, transparent), radial-gradient(1.5px 1.5px at 55% 14%, #fff, transparent), radial-gradient(1px 1px at 76% 56%, #fff, transparent), radial-gradient(2px 2px at 90% 24%, #ffe7a8, transparent), radial-gradient(1px 1px at 20% 90%, #fff, transparent), radial-gradient(1.5px 1.5px at 66% 86%, #fff, transparent), radial-gradient(1px 1px at 44% 46%, #fff, transparent); }
+  @keyframes twinkle { from { opacity: 0.25; } to { opacity: 0.95; } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes haloPulse { 0%, 100% { opacity: 0.35; transform: scale(1); } 50% { opacity: 0.7; transform: scale(1.35); } }
+  body::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0.45; animation: twinkle 6s ease-in-out infinite alternate;
+    background: radial-gradient(1.5px 1.5px at 8% 12%, #fff, transparent), radial-gradient(1px 1px at 92% 18%, #fff, transparent), radial-gradient(1.5px 1.5px at 40% 6%, #ffe7a8, transparent), radial-gradient(1px 1px at 70% 40%, #fff, transparent), radial-gradient(1px 1px at 15% 55%, #fff, transparent), radial-gradient(1.5px 1.5px at 85% 72%, #fff, transparent), radial-gradient(1px 1px at 30% 88%, #fff, transparent), radial-gradient(1px 1px at 58% 66%, #fff, transparent); }
+  body.light-mode::before { display: none; }
+  .hero-moon { width: 58px; height: 58px; filter: drop-shadow(0 0 12px rgba(255,236,170,0.55)); }
+  .hero-moon svg { width: 100%; height: 100%; display: block; }
+  .hero-greet:empty { display: none; }
+  .sky-card { position: relative; overflow: hidden; background: linear-gradient(160deg, #0b1d3a, #07251f); color: #fff; text-align: center; }
+  .sky-card > * { position: relative; }
+  #skySvg { width: 100%; max-width: 300px; display: block; margin: 0 auto; }
+  .sky-ring { fill: none; stroke: rgba(255,255,255,0.18); stroke-width: 1.5; }
+  .sky-tick { stroke: rgba(255,255,255,0.38); stroke-width: 1.5; }
+  .sky-orbit { fill: none; stroke: rgba(245,184,61,0.4); stroke-dasharray: 3 7; transform-origin: 140px 140px; animation: spin 70s linear infinite; }
+  #skySun { transform-origin: 140px 140px; transition: transform 1.6s cubic-bezier(.4,0,.2,1); }
+  #skySun .halo { transform-origin: 140px 20px; animation: haloPulse 3s ease-in-out infinite; }
+  #skyMoon { filter: drop-shadow(0 0 14px rgba(246,231,180,0.45)); }
+  .sky-cap { font-size: 13px; line-height: 1.7; margin-top: 6px; }
+  .sky-cap b { color: #ffe7a8; }
+
+  /* ===== Moon study (Home) + polish ===== */
+  .ms-card { position: relative; overflow: hidden; background: linear-gradient(160deg, #0b1d3a, #07251f); color: #fff; margin-top: 14px; }
+  .ms-card > * { position: relative; }
+  .ms-card .card-title { color: #fff; }
+  .ms-row { display: flex; gap: 8px; align-items: center; justify-content: center; }
+  .ms-row svg { width: 48%; max-width: 170px; }
+  #msMoon { filter: drop-shadow(0 0 16px rgba(246,231,180,0.35)); }
+  .ms-name { text-align: center; font-weight: 800; font-size: 16px; margin-top: 8px; }
+  .ms-ar { text-align: center; color: #ffe7a8; font-size: 20px; line-height: 1.4; }
+  .ms-card input[type=range] { width: 100%; accent-color: #f5b83d; margin: 12px 0 6px; padding: 0; background: none; border: none; }
+  .ms-vals { display: flex; gap: 8px; }
+  .ms-vals div { flex: 1; background: rgba(255,255,255,0.08); border-radius: 12px; padding: 8px 4px; text-align: center; }
+  .ms-vals small { display: block; font-size: 11px; opacity: 0.75; }
+  .ms-vals b { font-size: 15px; }
+  .ms-btns { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; }
+  .ms-btns button { padding: 9px 2px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: #fff; font-size: 12px; font-weight: 700; cursor: pointer; }
+  .ms-btns button.on { background: #f5b83d; color: #1a1200; border-color: #f5b83d; }
+  .ms-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+  .ms-tile { background: var(--card-2); border: 1px solid var(--border); border-radius: 12px; padding: 6px 2px; color: var(--text); display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 10px; cursor: pointer; }
+  .ms-tile svg { width: 100%; max-width: 38px; }
+  .ms-tile b { font-size: 11px; }
+  .ms-tile.sel { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .hero-moon { position: relative; }
+  .hero-moon::after { content: ''; position: absolute; inset: -9px; border: 1px dashed rgba(255,255,255,0.45); border-radius: 50%; animation: spin 20s linear infinite; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  .section.active > * { animation: fadeUp 0.5s ease both; }
+  .section.active > *:nth-child(2) { animation-delay: 0.07s; }
+  .section.active > *:nth-child(3) { animation-delay: 0.14s; }
+  .section.active > *:nth-child(4) { animation-delay: 0.21s; }
+
+  /* ===== Nine spheres ===== */
+  #spSvg { width: 100%; max-width: 320px; display: block; margin: 0 auto 6px; }
+  .sp-ring { fill: none; stroke: rgba(255,255,255,0.2); }
+  #spZodiac { transform-origin: 150px 150px; animation: spin 300s linear infinite reverse; }
+  #spAtlas { transform-origin: 150px 150px; animation: spin 60s linear infinite; }
+  .sp-body.hl { animation: haloPulse 1s ease-in-out 3; transform-box: fill-box; transform-origin: center; }
+  .sp-row { display: flex; align-items: center; gap: 8px; width: 100%; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 14px; padding: 8px; margin-top: 8px; color: #fff; text-align: left; cursor: pointer; }
+  .sp-n { width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 12px; color: #111; flex: none; }
+  .sp-names { flex: 1; min-width: 0; }
+  .sp-names b { display: block; font-size: 17px; line-height: 1.3; font-family: 'Amiri','Noto Naskh Arabic',serif; direction: rtl; text-align: left; }
+  .sp-names small { opacity: 0.75; font-size: 11px; line-height: 1.3; display: block; }
+  .sp-times { flex: none; text-align: right; font-size: 11px; line-height: 1.5; max-width: 46%; }
+  .sp-times svg { width: 84px; height: 32px; display: block; margin-left: auto; }
+  .sp-arc { fill: none; stroke: rgba(255,255,255,0.3); stroke-dasharray: 3 4; stroke-width: 1.5; }
+  .sp-times .t { display: block; white-space: nowrap; }
+</style>
+</head>
+<body>
+<noscript>
+  <h1>Isha-athululoom Publication &amp; Academy – إشاعة العلوم – ഇഷാഅത്തുൽ ഉലൂം</h1>
+  <p>Islamic astronomy kitabs (Tashrih al-Aflak, Uqlidis, Khulasat al-Hisab), video classes, a Hijri, Malayalam (Kollavarsham), English and Julian date converter, and moon phase and nine spheres study. Please enable JavaScript to use this app.</p>
+</noscript>
+
+<div id="splash" onclick="hideSplash()"><div class="sp-word ar"><span class="sp-alif">إ</span><span class="sp-rest">شاعة العلوم</span></div></div>
+
+<header>
+  <div class="brand" id="logoTrigger" onclick="handleLogoTap()">
+    <div class="logo-box">إ</div>
+    <div class="brand-text">
+      <h1>Isha-athululoom</h1>
+      <span>Publication &amp; Academy · <span class="ar">إشاعة العلوم</span></span>
+    </div>
+  </div>
+  <div style="display:flex; gap:6px;"><button class="theme-btn" id="langBtn" onclick="toggleLang()">മലയാളം</button><button class="theme-btn" id="themeBtn" onclick="toggleTheme()">Light</button></div>
+</header>
+
+<main>
+  <div id="syncStatusBar" class="sync-pill" style="display:none !important;"></div>
+
+  <!-- TAB 1: KITAB -->
+  <section id="tab-home" class="section active">
+    <div class="hero">
+      <div class="hero-top" style="justify-content:center;">
+        <div class="hero-moon" id="homeMoon"></div>
+      </div>
+      <div class="hero-date">
+        <div class="hd-ar ar" id="homeHijriAr"></div>
+        <div class="hd-ml" id="homeHijriMl"></div>
+        <div class="hd-row"><span id="homeGreg"></span><span id="homeMal"></span></div>
+      </div>
+    </div>
+    <div class="card ms-card starbg">
+      <div class="card-title"><span><span data-i18n="ms_title"></span> <span class="ar" style="color:#ffe7a8">القمر</span></span></div>
+      <div class="ms-row"><svg id="msMoon" viewBox="0 0 160 160"></svg><svg id="msOrbit" viewBox="0 0 160 160"></svg></div>
+      <div class="ms-name" id="msName"></div>
+      <div class="ms-ar ar" id="msNameAr"></div>
+      <input type="range" id="msSlider" min="0" max="29.5" step="0.01" value="0" oninput="onMoonSlider(this.value)">
+      <div class="ms-vals">
+        <div><small data-i18n="ms_age"></small><b id="msAge"></b></div>
+        <div><small data-i18n="ms_illum"></small><b id="msIllum"></b></div>
+      </div>
+      <div class="ms-btns">
+        <button onclick="moonLive()" data-i18n="ms_live"></button>
+        <button onclick="moonStep(-1)" data-i18n="ms_minus"></button>
+        <button onclick="moonStep(1)" data-i18n="ms_plus"></button>
+        <button id="msPlayBtn" onclick="moonPlayToggle()" data-i18n="ms_play"></button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title"><span data-i18n="ms_grid"></span></div>
+      <div class="ms-grid" id="msGrid"></div>
+    </div>
+    <div class="card ms-card starbg">
+      <div class="card-title"><span><span data-i18n="sp_title"></span> <span class="ar" style="color:#ffe7a8">الأفلاك التسعة</span></span></div>
+      <svg id="spSvg" viewBox="0 0 300 300"></svg>
+      <div id="spList"></div>
+      <p class="helper-text" style="color:rgba(255,255,255,0.7)" data-i18n="sp_note"></p>
+    </div>
+    <div class="card">
+      <div class="card-title"><span data-i18n="ms_book_t"></span></div>
+      <p class="helper-text" data-i18n="ms_note"></p>
+    </div>
+  </section>
+
+  <!-- TAB 1: KITAB -->
+  <section id="tab-kitab" class="section">
+    <div class="sec-head" style="margin-top:4px;"><span data-i18n="h_books"></span><span class="ar">الكتب</span></div>
+    <input type="text" id="kitabSearch" data-i18n-ph="search_ph" placeholder="Search books..." oninput="renderKitabs()">
+    <div class="kitab-grid" id="kitabList"></div>
+  </section>
+
+  <!-- TAB 2: CLASS -->
+  <section id="tab-class" class="section">
+    <div id="classGridView">
+      <div class="card">
+        <div class="card-title"><span><span data-i18n="class_title"></span> <span class="ar" style="color:var(--accent)">الدروس</span></span></div>
+        <p class="helper-text" data-i18n="class_help"></p>
+      </div>
+      <div class="pl-grid" id="videoList"></div>
+    </div>
+
+    <div id="classDetailView" style="display:none;">
+      <div class="pl-detail-head">
+        <button class="btn btn-sm btn-secondary" onclick="closePlaylist()" data-i18n="back">Back</button>
+        <div id="plDetailIcon" class="pl-icon"></div>
+        <div style="min-width:0;">
+          <div class="pl-detail-title" id="plDetailTitle"></div>
+          <div id="plDetailBadge"></div>
+        </div>
+      </div>
+      <div class="pl-player" id="plPlayer"></div>
+      <div class="pl-now" id="plNowTitle"></div>
+      <div id="plLessonList"></div>
+    </div>
+  </section>
+
+  <!-- TAB 3: NOTE -->
+  <section id="tab-note" class="section">
+    <div class="card">
+      <div class="card-title"><span>പുതിയ നോട്ട് എഴുതുക</span></div>
+      <select id="noteKitabSelect"></select>
+      <input type="text" id="noteTitle" placeholder="തലക്കെട്ട് (ഉദാ: പേജ് 12 കുറിപ്പ്)">
+      <textarea id="noteBody" rows="3" placeholder="നിങ്ങളുടെ പഠനക്കുറിപ്പുകൾ ഇവിടെ എഴുതുക..."></textarea>
+      <button class="btn" style="width:100%" onclick="saveNote()">നോട്ട് സേവ് ചെയ്യുക</button>
+    </div>
+    <div id="noteList"></div>
+  </section>
+
+  <!-- TAB 4: DATE CONVERTER -->
+  <section id="tab-date" class="section">
+    <div class="card sky-card starbg">
+      <svg id="skySvg" viewBox="0 0 280 280" aria-hidden="true"></svg>
+      <div class="sky-cap" id="skyCaption"></div>
+    </div>
+    <div class="card today-share-card">
+      <div class="card-title"><span data-i18n="d_today"></span><span class="badge">Today</span></div>
+      <div class="today-share-lines" id="todaySharePreview">--</div>
+      <div class="row">
+        <button class="btn" onclick="shareTodayDate()" data-i18n="d_share"></button>
+        <button class="btn btn-secondary" onclick="setToday()" data-i18n="d_today_btn"></button>
+      </div>
+    </div>
+
+    <div class="row" style="margin-bottom:12px;">
+      <button class="btn btn-secondary" onclick="copyAllDates()" data-i18n="d_copy"></button>
+      <button class="btn btn-secondary" onclick="shareAllDates()" data-i18n="d_shareall"></button>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span>English (Gregorian)</span><span class="badge">AD / CE</span></div>
+      <input type="text" id="gregDateInput" data-i18n-ph="d_greg_ph" placeholder="DD-MM-YYYY (e.g. 12-12-2026)" oninput="onGregTextInput()" onchange="onGregChange()">
+      <div class="date-result" id="gregDisplay">--</div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span data-i18n="d_jul"></span><span class="badge">JC</span></div>
+      <div class="row">
+        <select id="julDay" onchange="onJulianManualChange()"></select>
+        <select id="julMonth" onchange="onJulianManualChange()"></select>
+        <input type="number" id="julYear" oninput="onJulianManualChange()" onchange="onJulianManualChange()">
+      </div>
+      <div class="date-result" id="julDisplay">--</div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span data-i18n="d_hij"></span><span class="badge">هجري</span></div>
+      <div class="row">
+        <select id="hijriDay" onchange="onHijriManualChange()"></select>
+        <select id="hijriMonth" onchange="onHijriManualChange()"></select>
+        <input type="number" id="hijriYear" oninput="onHijriManualChange()" onchange="onHijriManualChange()">
+      </div>
+      <div class="date-result" id="hijriDisplay">--</div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span data-i18n="d_mal"></span><span class="badge">ME</span></div>
+      <div class="row">
+        <select id="malDay" onchange="onMalManualChange()"></select>
+        <select id="malMonth" onchange="onMalManualChange()"></select>
+        <input type="number" id="malYear" oninput="onMalManualChange()" onchange="onMalManualChange()">
+      </div>
+      <div class="date-result" id="malDisplay">--</div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span data-i18n="d_off"></span></div>
+      <select id="hijriOffset" onchange="onOffsetChange()">
+        <option value="-2">ഉമ്മുൽ ഖുറാ കലണ്ടർ (-2 ദിവസം മാറ്റം)</option>
+        <option value="-1">ഉമ്മുൽ ഖുറാ കലണ്ടർ (-1 ദിവസം മാറ്റം)</option>
+        <option value="0" selected>ഉമ്മുൽ ഖുറാ കലണ്ടർ (0 ദിവസം മാറ്റം)</option>
+        <option value="1">ഉമ്മുൽ ഖുറാ കലണ്ടർ (+1 ദിവസം മാറ്റം)</option>
+        <option value="2">ഉമ്മുൽ ഖുറാ കലണ്ടർ (+2 ദിവസം മാറ്റം)</option>
+      </select>
+      <p class="helper-text" data-i18n="d_help"></p>
+    </div>
+  </section>
+</main>
+
+<nav class="bottom-nav">
+  <button class="nav-item active" data-tab="home" onclick="switchTab('home', this)">
+    <span data-i18n="nav_home"></span><small class="ar">الرئيسية</small>
+  </button>
+  <button class="nav-item" data-tab="kitab" onclick="switchTab('kitab', this)">
+    <span data-i18n="nav_books"></span><small class="ar">كتب</small>
+  </button>
+  <button class="nav-item" data-tab="class" onclick="switchTab('class', this)">
+    <span data-i18n="nav_classes"></span><small class="ar">دروس</small>
+  </button>
+  <button class="nav-item" data-tab="date" onclick="switchTab('date', this)">
+    <span data-i18n="nav_date"></span><small class="ar">تقويم</small>
+  </button>
+</nav>
+
+<!-- Admin Login Modal (Firebase email + password) -->
+<div class="modal-backdrop" id="adminLoginModal">
+  <div class="modal-box">
+    <div class="card-title"><span>Admin Login</span><button class="btn btn-sm btn-secondary" onclick="closeModal('adminLoginModal')">✕</button></div>
+    <p class="helper-text" style="margin-bottom:10px;">അഡ്മിൻ ഇമെയിലും പാസ്‌വേഡും നൽകുക:</p>
+    <input type="email" id="adminEmailInput" placeholder="Email" autocomplete="username">
+    <input type="password" id="adminPassInput" placeholder="Password" autocomplete="current-password">
+    <button class="btn" style="width:100%" onclick="adminLogin()">പ്രവേശിക്കുക</button>
+  </div>
+</div>
+
+<!-- Admin Panel Modal -->
+<div class="modal-backdrop" id="adminModal">
+  <div class="modal-box">
+    <div class="card-title"><span>അഡ്മിൻ പാനൽ</span><span style="display:flex; gap:6px;"><button class="btn btn-sm btn-secondary" onclick="adminLogout()">Sign out</button><button class="btn btn-sm btn-secondary" onclick="closeModal('adminModal')">✕</button></span></div>
+    
+    <div class="card">
+      <div class="card-title"><span>പുതിയ കിതാബ് ചേർക്കുക</span></div>
+      <input type="text" id="newKitabTitle" placeholder="കിതാബിന്റെ പേര്">
+      <input type="text" id="newKitabAuthor" placeholder="രചയിതാവ് / വിവരണം">
+      <label class="helper-text" style="display:block; margin-bottom:4px;">ഫോൺ ഫയലിൽ നിന്ന് PDF തിരഞ്ഞെടുക്കുക:</label>
+      <input type="file" id="newKitabFile" accept="application/pdf,.pdf" onchange="handlePdfFileSelect(event)">
+      <div id="selectedPdfInfo" class="helper-text" style="margin-bottom:8px; color:var(--primary);"></div>
+      <input type="url" id="newKitabUrl" placeholder="അല്ലെങ്കിൽ PDF ലിങ്ക് (Google Drive / Web URL)">
+      <label class="helper-text" style="display:block; margin-bottom:4px;">പുസ്തകത്തിന്റെ ഫോട്ടോ / ചട്ട തിരഞ്ഞെടുക്കുക (Choose Photos):</label>
+      <input type="file" id="newKitabCoverFile" accept="image/*" onchange="handleCoverPhotoSelect(event)">
+      <div id="selectedCoverInfo" class="helper-text" style="margin-bottom:8px; color:var(--primary);"></div>
+      <input type="url" id="newKitabCover" placeholder="അല്ലെങ്കിൽ കവർ ഫോട്ടോ ലിങ്ക് (Optional)">
+      <select id="newKitabPlaylistSelect"></select>
+      <button class="btn" style="width:100%" onclick="addKitab()">കിതാബ് ചേർക്കുക</button>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span>കിതാബ് / YouTube പ്ലേലിസ്റ്റ് &amp; വീഡിയോകൾ</span></div>
+      <input type="text" id="newPlaylistTitle" placeholder="പ്ലേലിസ്റ്റിന്റെ പേര് (ഉദാ: ഫത്ഹുൽ മുഈൻ ദർസ്)">
+      <select id="newPlaylistKitabSelect"></select>
+      <label class="helper-text" style="display:block; margin-bottom:4px;">ഐക്കൺ തിരഞ്ഞെടുക്കുക:</label>
+      <div class="pl-pick-grid" id="plIconPicker"></div>
+      <input type="text" id="newPlaylistIconCustom" maxlength="4" placeholder="അല്ലെങ്കിൽ സ്വന്തം ഐക്കൺ (ഒരു അക്ഷരം / ഇമോജി)" oninput="onPlaylistCustomIcon()">
+      <label class="helper-text" style="display:block; margin-bottom:4px;">ഐക്കണിന്റെ നിറം:</label>
+      <div class="pl-color-grid" id="plColorPicker"></div>
+      <div class="pl-preview-row">
+        <div class="pl-icon" id="plPreviewIcon"></div>
+        <div class="helper-text" id="plPreviewName" style="font-weight:700; margin-top:0;"></div>
+      </div>
+      <button class="btn btn-secondary" id="createPlaylistBtn" style="width:100%; margin-bottom:10px;" onclick="createPlaylist()">+ പുതിയ പ്ലേലിസ്റ്റ് ഉണ്ടാക്കുക</button>
+      <button class="btn btn-sm btn-secondary" id="cancelPlaylistEditBtn" style="width:100%; margin-bottom:10px; display:none;" onclick="resetPlaylistForm()">റദ്ദാക്കുക</button>
+
+      <div style="border-top:1px solid var(--border); padding-top:10px; margin-top:4px;">
+        <label class="helper-text" style="display:block; margin-bottom:4px;">പ്ലേലിസ്റ്റിലേക്ക് YouTube വീഡിയോ ചേർക്കുക:</label>
+        <select id="targetPlaylistSelect"></select>
+        <input type="text" id="newVideoTitle" placeholder="വീഡിയോ / ക്ലാസ്സിന്റെ തലക്കെട്ട്">
+        <input type="url" id="newVideoUrl" placeholder="YouTube Video ലിങ്ക്">
+        <button class="btn" style="width:100%" onclick="addVideo()">വീഡിയോ ചേർക്കുക</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span>നിലവിലുള്ള ഉള്ളടക്കം നിയന്ത്രിക്കുക</span></div>
+      <div id="adminManageList"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Kitab Reader Modal -->
+<div class="modal-backdrop" id="readerModal">
+  <div class="modal-box" style="max-width:600px;">
+    <div class="card-title"><span id="readerTitle">കിതാബ്</span><button class="btn btn-sm btn-secondary" onclick="closeModal('readerModal')">✕</button></div>
+    <iframe id="readerFrame" style="width:100%; height:65vh; border:none; border-radius:10px; background:#fff;"></iframe>
+    <div id="readerPlaylistBox" style="margin-top:10px;"></div>
+    <div style="margin-top:8px; display:flex; justify-content:space-between; align-items:center; gap:8px;">
+      <button id="readerOpenPlaylistBtn" class="btn btn-sm btn-secondary" style="display:none;" onclick="jumpToKitabPlaylist()">▶️ ഈ കിതാബിന്റെ പ്ലേലിസ്റ്റ്</button>
+      <a id="readerExternalLink" href="#" target="_blank" class="btn btn-sm">പുറത്ത് തുറക്കുക ↗</a>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toastBox"></div>
+
+<!-- Firebase SDK (Compat for easy single-file reliability) -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+
+<script>
+// =========================================================================
+// നിങ്ങളുടെ പൂർണ്ണമായ databaseURL ഇവിടെ നൽകുക (ഉദാ: https://isha-athululoom-publication-xxxxx.firebaseio.com)
+// =========================================================================
+// Firebase Authentication (admin login). Fill these from: Firebase console > Project settings > Your apps > Web app > Config
+const FIREBASE_AUTH_CONFIG = {
+  apiKey: "AIzaSyCJ3BoOj7q-zm2CzNXqK8apRwGRr_BsWcI",
+  authDomain: "isha-athululoom-publication.firebaseapp.com",
+  projectId: "isha-athululoom-publication",
+  appId: "1:812707837447:web:98a5764107440c30855ca2"
+};
+
+const FIREBASE_DATABASE_URL = "https://isha-athululoom-publication-default-rtdb.firebaseio.com/";
+
+const DEFAULT_KITABS = [];
+
+const DEFAULT_PLAYLISTS = [];
+
+const DEFAULT_VIDEOS = [];
+
+let kitabs = JSON.parse(localStorage.getItem('isha_kitabs') || 'null') || DEFAULT_KITABS;
+let playlists = JSON.parse(localStorage.getItem('isha_playlists') || 'null') || DEFAULT_PLAYLISTS;
+let videos = JSON.parse(localStorage.getItem('isha_videos') || 'null') || DEFAULT_VIDEOS;
+let notes = JSON.parse(localStorage.getItem('isha_notes') || '[]');
+let hijriOffset = parseInt(localStorage.getItem('isha_hijri_offset') || '0', 10);
+let chosenPdfDataUrl = '';
+let chosenCoverDataUrl = '';
+let chosenPdfName = '';
+let activeReaderPlaylistId = '';
+
+let dbRef = null;
+let isLiveConnected = false;
+
+function initFirebaseLiveSync() {
+  const statusEl = document.getElementById('syncStatusBar');
+  if (!FIREBASE_DATABASE_URL || FIREBASE_DATABASE_URL.includes("PASTE_YOUR_FULL_DATABASE_URL_HERE")) {
+    if(statusEl) statusEl.style.display="none";
+    return;
+  }
+  try {
+    firebase.initializeApp(Object.assign({ databaseURL: FIREBASE_DATABASE_URL }, FIREBASE_AUTH_CONFIG));
+    dbRef = firebase.database().ref('isha_publication_v1');
+
+    // Listen for live updates every ~1-3 seconds automatically via Firebase WebSocket
+    dbRef.child('kitabs').on('value', (snap) => {
+      const val = snap.val();
+      if (Array.isArray(val) && val.length > 0) {
+        kitabs = val;
+        localStorage.setItem('isha_kitabs', JSON.stringify(kitabs));
+        renderKitabs();
+        renderAdminManage();
+      } else if (val === null) {
+        dbRef.child('kitabs').set(kitabs);
+      }
+      setLiveBadge(true);
+    });
+
+    dbRef.child('playlists').on('value', (snap) => {
+      const val = snap.val();
+      if (Array.isArray(val) && val.length > 0) {
+        playlists = val;
+        localStorage.setItem('isha_playlists', JSON.stringify(playlists));
+        renderVideos();
+        renderAdminManage();
+      } else if (val === null) {
+        dbRef.child('playlists').set(playlists);
+      }
+      setLiveBadge(true);
+    });
+
+    dbRef.child('videos').on('value', (snap) => {
+      const val = snap.val();
+      if (Array.isArray(val) && val.length > 0) {
+        videos = val;
+        localStorage.setItem('isha_videos', JSON.stringify(videos));
+        renderVideos();
+        renderAdminManage();
+      } else if (val === null) {
+        dbRef.child('videos').set(videos);
+      }
+      setLiveBadge(true);
+    });
+  } catch (err) {
+    console.error("Firebase init error:", err);
+    if(statusEl) statusEl.style.display="none";
+  }
+}
+
+function setLiveBadge(live) {
+  isLiveConnected = live;
+  const statusEl = document.getElementById('syncStatusBar');
+  if (statusEl) {
+    statusEl.style.display = "none";
+  }
+}
+
+function pushKitabsToCloud() {
+  localStorage.setItem('isha_kitabs', JSON.stringify(kitabs));
+  if (dbRef) {
+    dbRef.child('kitabs').set(kitabs);
+  }
+}
+
+function pushPlaylistsToCloud() {
+  localStorage.setItem('isha_playlists', JSON.stringify(playlists));
+  if (dbRef) {
+    dbRef.child('playlists').set(playlists);
+  }
+}
+
+function pushVideosToCloud() {
+  localStorage.setItem('isha_videos', JSON.stringify(videos));
+  if (dbRef) {
+    dbRef.child('videos').set(videos);
+  }
+}
+
+const HIJRI_MONTHS = ['മുഹറം', 'സഫർ', 'റബീഉൽ അവ്വൽ', 'റബീഉൽ ആഖിർ', 'ജമാദുൽ അവ്വൽ', 'ജമാദുൽ ആഖിർ', 'റജബ്', 'ശഅ്ബാൻ', 'റമളാൻ', 'ശവ്വാൽ', 'ദുൽഖഅദ്', 'ദുൽഹിജ്ജ'];
+const MAL_MONTHS = ['ചിങ്ങം', 'കന്നി', 'തുലാം', 'വൃശ്ചികം', 'ധനു', 'മകരം', 'കുംഭം', 'മീനം', 'മേടം', 'ഇടവം', 'മിഥുനം', 'കർക്കടകം'];
+const WEEKDAYS_ML = ['ഞായർ', 'തിങ്കൾ', 'ചൊവ്വ', 'ബുധൻ', 'വ്യാഴം', 'വെള്ളി', 'ശനി'];
+
+function showToast(msg) {
+  const t = document.getElementById('toastBox');
+  t.textContent = msg;
+  t.style.display = 'block';
+  setTimeout(() => { t.style.display = 'none'; }, 2400);
+}
+
+function toggleTheme() {
+  document.body.classList.toggle('light-mode');
+  const isLight = document.body.classList.contains('light-mode');
+  document.getElementById('themeBtn').textContent = isLight ? 'Dark' : 'Light';
+  localStorage.setItem('isha_theme', isLight ? 'light' : 'dark');
+}
+if (localStorage.getItem('isha_theme') === 'light') {
+  document.body.classList.add('light-mode');
+  document.getElementById('themeBtn').textContent = 'Dark';
+}
+
+function switchTab(name, btn) {
+  if (name !== 'class' && typeof stopPlayer === 'function') stopPlayer();
+  if (name !== 'home' && typeof moonPause === 'function') moonPause();
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  if (btn) btn.classList.add('active');
+}
+
+let tapCount = 0, tapTimer = null;
+function handleLogoTap() {
+  tapCount++;
+  clearTimeout(tapTimer);
+  tapTimer = setTimeout(() => { tapCount = 0; }, 1500);
+  if (tapCount >= 5) {
+    tapCount = 0;
+    if (adminUser) openAdminPanel();
+    else document.getElementById('adminLoginModal').classList.add('open');
+  }
+}
+
+let adminUser = null;
+function adminAuth() {
+  if (!FIREBASE_AUTH_CONFIG.apiKey) return null;
+  try { return firebase.auth(); } catch (e) { return null; }
+}
+function authProblem() {
+  if (typeof firebase === 'undefined') return 'Firebase ലോഡ് ആയിട്ടില്ല — ഇന്റർനെറ്റ് / ആഡ് ബ്ലോക്കർ പരിശോധിക്കുക';
+  if (typeof firebase.auth !== 'function') return 'Firebase Auth ഫയൽ ലോഡ് ആയില്ല — പേജ് റിഫ്രഷ് ചെയ്യുക';
+  if (!FIREBASE_AUTH_CONFIG.apiKey) return 'Firebase config ചേർത്തിട്ടില്ല';
+  try { firebase.auth(); return ''; } catch (e) { return 'Auth പിശക്: ' + (e.code || e.message); }
+}
+function loadAuthScript(cb) {
+  if (typeof firebase === 'undefined' || typeof firebase.auth === 'function') { cb(); return; }
+  const s = document.createElement('script');
+  s.src = 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js';
+  s.onload = cb; s.onerror = cb;
+  document.head.appendChild(s);
+}
+let authRetried = false;
+function initAdminAuth() {
+  const a = adminAuth();
+  if (a) a.onAuthStateChanged(u => { adminUser = u; });
+}
+function openAdminPanel() {
+  renderAdminManage();
+  document.getElementById('adminModal').classList.add('open');
+}
+function adminLogin() {
+  const a = adminAuth();
+  if (!a) {
+    if (!authRetried) {
+      authRetried = true;
+      loadAuthScript(() => { if (adminAuth()) { initAdminAuth(); adminLogin(); } else showToast(authProblem()); });
+    } else showToast(authProblem());
+    return;
+  }
+  const email = document.getElementById('adminEmailInput').value.trim();
+  const pass = document.getElementById('adminPassInput').value;
+  if (!email || !pass) { showToast('ഇമെയിലും പാസ്‌വേഡും നൽകുക'); return; }
+  a.signInWithEmailAndPassword(email, pass).then(() => {
+    document.getElementById('adminPassInput').value = '';
+    closeModal('adminLoginModal');
+    openAdminPanel();
+  }).catch(err => {
+    const c = (err && err.code) || '';
+    showToast(/network/.test(c) ? 'ഇന്റർനെറ്റ് ബന്ധം പരിശോധിക്കുക' : /too-many/.test(c) ? 'ശ്രമങ്ങൾ കൂടുതലാണ്, കുറച്ച് കഴിഞ്ഞ് നോക്കുക' : 'ഇമെയിലോ പാസ്‌വേഡോ തെറ്റാണ്');
+  });
+}
+function adminLogout() {
+  const a = adminAuth();
+  if (a) a.signOut();
+  adminUser = null;
+  closeModal('adminModal');
+  showToast('ലോഗ്ഔട്ട് ചെയ്തു');
+}
+// writes rejected by the database rules (not signed in as admin)
+window.addEventListener('unhandledrejection', (e) => {
+  const r = e.reason || {};
+  if (adminUser && /permission_denied/i.test(String(r.code || r.message || ''))) showToast('Firebase-ൽ സേവ് ചെയ്യാൻ അനുമതിയില്ല — റൂൾസ് പരിശോധിക്കുക');
+});
+
+function closeModal(id) {
+  document.getElementById(id).classList.remove('open');
+}
+
+function renderKitabs() {
+  if (typeof renderHome === 'function') renderHome();
+  const q = (document.getElementById('kitabSearch').value || '').toLowerCase();
+  const list = document.getElementById('kitabList');
+  const sel = document.getElementById('noteKitabSelect');
+  list.innerHTML = '';
+  sel.innerHTML = '<option value="പൊതുവായ നോട്ട്">പൊതുവായ നോട്ട്</option>';
+
+  kitabs.forEach(k => {
+    sel.innerHTML += `<option value="${k.title}">${k.title}</option>`;
+    if (k.title.toLowerCase().includes(q) || k.author.toLowerCase().includes(q)) {
+      const style = k.cover ? `background-image:url('${k.cover}');` : '';
+      list.innerHTML += `
+        <div class="kitab-card">
+          <div class="kitab-cover" style="${style}">${k.cover ? '' : k.title}</div>
+          <div class="kitab-body">
+            <div>
+              <div class="kitab-title">${k.title}</div>
+              <div class="kitab-sub">${k.author}</div>
+            </div>
+            <div class="kitab-btns">
+              <button class="btn btn-sm" onclick="openKitab('${k.id}')">${t('read')}</button>
+              ${(playlists.find(p => p.id === k.playlistId || p.kitabId === k.id)) ? `<button class="btn btn-sm btn-secondary" onclick="openKitabClass('${k.id}')">${t('class_btn')}</button>` : ''}
+            </div>
+          </div>
+        </div>`;
+    }
+  });
+}
+
+function dataUrlToBlobUrl(du) {
+  const parts = du.split(',');
+  const mime = (parts[0].match(/data:([^;]+)/) || [])[1] || 'application/pdf';
+  const bin = atob(parts[1] || '');
+  const arr = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+  return URL.createObjectURL(new Blob([arr], { type: mime }));
+}
+function pdfTargetUrl(url) {
+  const u = String(url || '').trim();
+  if (u.startsWith('data:')) return dataUrlToBlobUrl(u);
+  if (u.includes('drive.google.com')) {
+    const m = u.match(/\/file\/d\/([^/?#]+)/) || u.match(/[?&]id=([^&#]+)/);
+    if (m) return 'https://drive.google.com/file/d/' + m[1] + '/view';
+  }
+  return u;
+}
+// opens the PDF directly in the phone's PDF viewer / browser (no in-app frame)
+function openKitab(id) {
+  const k = kitabs.find(x => x.id === id);
+  if (!k || !k.url) { showToast(t('pdf_na')); return; }
+  let url;
+  try { url = pdfTargetUrl(k.url); } catch (e) { showToast(t('pdf_fail')); return; }
+  const a = document.createElement('a');
+  a.href = url; a.target = '_blank'; a.rel = 'noopener';
+  document.body.appendChild(a); a.click(); a.remove();
+  if (url.startsWith('blob:')) setTimeout(() => URL.revokeObjectURL(url), 120000);
+}
+function goTab(name) {
+  switchTab(name, document.querySelector('.nav-item[data-tab="' + name + '"]'));
+  window.scrollTo(0, 0);
+}
+function openKitabClass(id) {
+  const k = kitabs.find(x => x.id === id);
+  const pl = k && playlists.find(p => p.id === k.playlistId || p.kitabId === k.id);
+  if (!pl) return;
+  goTab('class');
+  openPlaylist(pl.id);
+}
+function openClassFromHome(id) { goTab('class'); openPlaylist(id); }
+
+// ===== Language (English default, Malayalam optional) =====
+const I18N = { ml: {"nav_home": "ഹോം", "nav_books": "കിതാബ്", "nav_classes": "ക്ലാസ്സ്", "nav_date": "തീയതി", "h_books": "കിതാബുകൾ", "h_classes": "ക്ലാസ്സുകൾ", "see_all": "എല്ലാം ›", "st_books": "കിതാബുകൾ", "st_classes": "ക്ലാസ്സുകൾ", "st_videos": "വീഡിയോകൾ", "greet_m": "സുപ്രഭാതം", "greet_a": "ശുഭ മധ്യാഹ്നം", "greet_e": "ശുഭ സായാഹ്നം", "empty_books": "ഇതുവരെ കിതാബുകളൊന്നും ചേർത്തിട്ടില്ല.", "empty_classes": "ഇതുവരെ ക്ലാസ്സുകളൊന്നും ചേർത്തിട്ടില്ല.", "search_ph": "കിതാബുകൾ തിരയുക...", "read": "📖 വായിക്കുക", "class_title": "വീഡിയോ ക്ലാസ്സുകൾ", "class_help": "ഇസ്ലാമിക വിജ്ഞാന ക്ലാസ്സുകളും ദർസുകളും ഇവിടെ നേരിട്ട് കാണാം.", "back": "← തിരികെ", "tap_watch": "ക്ലാസ് കാണാൻ ടാപ്പ് ചെയ്യുക", "no_videos": "വീഡിയോകളൊന്നുമില്ല", "no_videos_pl": "ഈ ക്ലാസ്സിൽ ഇതുവരെ വീഡിയോകളൊന്നും ചേർത്തിട്ടില്ല.", "class_end": "ക്ലാസ് കഴിഞ്ഞു • വീണ്ടും കാണാൻ ടാപ്പ് ചെയ്യുക", "pdf_na": "ഈ കിതാബിന്റെ PDF ലഭ്യമല്ല", "pdf_fail": "PDF തുറക്കാൻ കഴിഞ്ഞില്ല", "out_range": "വർഷം 0 മുതൽ 9999 വരെയുള്ള തീയതികൾ മാത്രമേ പിന്തുണയ്ക്കൂ", "d_today": "✨ ഇന്നത്തെ തീയതി (Share)", "d_share": "📤 ഇന്നത്തെ തീയതി ഷെയർ ചെയ്യുക", "d_today_btn": "🔄 ഇന്ന്", "d_copy": "കോപ്പി ചെയ്യുക", "d_shareall": "ഷെയർ ചെയ്യുക", "d_greg_ph": "DD-MM-YYYY (ഉദാ: 12-12-2026)", "d_jul": "ജൂലിയൻ (Julian)", "d_hij": "ഹിജ്റ (Hijri)", "d_mal": "മലയാളം (കൊല്ലവർഷം)", "d_off": "ഹിജ്റ തീയതി ക്രമീകരണം", "d_help": "ഹിജ്റ തീയതി ഉമ്മുൽ ഖുറാ കണക്കു പ്രകാരമാണ്. നാട്ടിലെ മാസപ്പിറവി അനുസരിച്ച് ഒരു ദിവസം വ്യത്യാസം വരാം; അതിന് മുകളിലെ ക്രമീകരണം ഉപയോഗിക്കുക. കൊല്ലവർഷ മാസാരംഭം സൂര്യ സംക്രമണം കണക്കാക്കിയതാണ്; പഞ്ചാംഗത്തിൽ മാസത്തിന്റെ ആദ്യ ദിവസം ചിലപ്പോൾ ഒരു ദിവസം വ്യത്യാസപ്പെടാം. ഇംഗ്ലീഷ് വർഷം 0 മുതൽ 9999 വരെ; ഇംഗ്ലീഷ്, ജൂലിയൻ, ഹിജ്റ, കൊല്ലവർഷം എന്നിവയിൽ ഏതിലെങ്കിലും വർഷം (0 ഉൾപ്പെടെ) നൽകിയാൽ മറ്റുള്ളവ കണക്കാക്കി കാണിക്കും. ഹിജ്റ 1300–1600-ന് പുറത്തുള്ളതും പഴയ കൊല്ലവർഷ തീയതികളും ഗണിത രീതിയിൽ കണക്കാക്കിയതാണ്, ഒന്നോ രണ്ടോ ദിവസം വ്യത്യാസം വരാം. ഇംഗ്ലീഷ് തീയതികൾ യഥാർത്ഥത്തിൽ ഉപയോഗിച്ചിരുന്ന കലണ്ടർ പ്രകാരമാണ്: 1582 ഒക്ടോബർ 4 വ്യാഴം വരെ ജൂലിയൻ, ഒക്ടോബർ 15 വെള്ളി മുതൽ ഗ്രിഗോറിയൻ — ഇടയിലെ പത്ത് ദിവസം ഒഴിവാക്കി. ജൂലിയൻ കാർഡ് ഏത് വർഷത്തിലും ജൂലിയൻ കലണ്ടർ കാണിക്കും (ഉദാ. ഹിജ്റ 1 മുഹറം 1 = 16 ജൂലൈ 622 ജൂലിയൻ).", "d_off_opt": "ഉമ്മുൽ ഖുറാ കലണ്ടർ ({n} ദിവസം മാറ്റം)"}, en: {"nav_home": "Home", "nav_books": "Books", "nav_classes": "Classes", "nav_date": "Date", "h_books": "Books", "h_classes": "Classes", "see_all": "See all ›", "st_books": "Books", "st_classes": "Classes", "st_videos": "Videos", "greet_m": "Good morning", "greet_a": "Good afternoon", "greet_e": "Good evening", "empty_books": "No books added yet.", "empty_classes": "No classes added yet.", "search_ph": "Search books...", "read": "📖 Read", "class_title": "Video Classes", "class_help": "Watch Islamic classes and dars right here.", "back": "← Back", "tap_watch": "Tap to watch", "no_videos": "No videos", "no_videos_pl": "No videos have been added to this class yet.", "class_end": "Class finished • tap to watch again", "pdf_na": "No PDF available for this book", "pdf_fail": "Could not open the PDF", "out_range": "Only dates from year 0 to 9999 are supported", "d_today": "✨ Today's Date (Share)", "d_share": "📤 Share today's date", "d_today_btn": "🔄 Today", "d_copy": "Copy all", "d_shareall": "Share all", "d_greg_ph": "DD-MM-YYYY (e.g. 12-12-2026)", "d_jul": "Julian", "d_hij": "Hijri", "d_mal": "Malayalam (Kollavarsham)", "d_off": "Hijri date adjustment", "d_help": "Hijri dates follow the Umm al-Qura calendar. Local moon sighting can differ by a day — use the adjustment above. Kollavarsham month starts are calculated from the sun's transit (sankranti) and may differ by a day from printed almanacs. Enter a year (0 included) in English, Julian, Hijri or Kollavarsham and the others are calculated; English years run from 0 to 9999. Hijri outside 1300–1600 AH and older Kollavarsham dates are calculated arithmetically and may differ by a day or two. English dates follow the calendar actually in use: Julian up to Thursday 4 Oct 1582, then Gregorian from Friday 15 Oct 1582 — the ten days between were dropped. The Julian card shows the Julian calendar for every year (e.g. 1 Muharram 1 AH = 16 July 622 Julian).", "d_off_opt": "Umm al-Qura calendar ({n} day shift)"} };
+const NAME_SETS = {"ml": {"hij": ["മുഹറം", "സഫർ", "റബീഉൽ അവ്വൽ", "റബീഉൽ ആഖിർ", "ജമാദുൽ അവ്വൽ", "ജമാദുൽ ആഖിർ", "റജബ്", "ശഅ്ബാൻ", "റമളാൻ", "ശവ്വാൽ", "ദുൽഖഅദ്", "ദുൽഹിജ്ജ"], "mal": ["ചിങ്ങം", "കന്നി", "തുലാം", "വൃശ്ചികം", "ധനു", "മകരം", "കുംഭം", "മീനം", "മേടം", "ഇടവം", "മിഥുനം", "കർക്കടകം"], "wk": ["ഞായർ", "തിങ്കൾ", "ചൊവ്വ", "ബുധൻ", "വ്യാഴം", "വെള്ളി", "ശനി"], "jul": ["ജനുവരി", "ഫെബ്രുവരി", "മാർച്ച്", "ഏപ്രിൽ", "മേയ്", "ജൂൺ", "ജൂലൈ", "ഓഗസ്റ്റ്", "സെപ്റ്റംബർ", "ഒക്ടോബർ", "നവംബർ", "ഡിസംബർ"]}, "en": {"hij": ["Muharram", "Safar", "Rabi' al-Awwal", "Rabi' al-Thani", "Jumada al-Ula", "Jumada al-Akhirah", "Rajab", "Sha'ban", "Ramadan", "Shawwal", "Dhu al-Qa'dah", "Dhu al-Hijjah"], "mal": ["Chingam", "Kanni", "Thulam", "Vrischikam", "Dhanu", "Makaram", "Kumbham", "Meenam", "Medam", "Edavam", "Mithunam", "Karkidakam"], "wk": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "jul": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]}};
+let lang = (function () { try { return localStorage.getItem('isha_lang') === 'ml' ? 'ml' : 'en'; } catch (e) { return 'en'; } })();
+function t(key) { return (I18N[lang] && I18N[lang][key]) || I18N.en[key] || key; }
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
+  const n = NAME_SETS[lang];
+  [['hij', HIJRI_MONTHS], ['mal', MAL_MONTHS], ['wk', WEEKDAYS_ML], ['jul', JULIAN_MONTHS]].forEach(p => p[1].splice(0, p[1].length, ...n[p[0]]));
+  [['hijriMonth', HIJRI_MONTHS], ['malMonth', MAL_MONTHS], ['julMonth', JULIAN_MONTHS]].forEach(p => {
+    const sel = document.getElementById(p[0]);
+    if (sel) Array.from(sel.options).forEach((o, i) => { o.textContent = p[1][i]; });
+  });
+  const off = document.getElementById('hijriOffset');
+  if (off) Array.from(off.options).forEach(o => { const v = parseInt(o.value, 10); o.textContent = t('d_off_opt').replace('{n}', (v > 0 ? '+' : '') + v); });
+  document.getElementById('langBtn').textContent = lang === 'en' ? 'മലയാളം' : 'English';
+  renderKitabs();
+  renderVideos();
+  if (lastJdn !== null) renderAllFromJdn(lastJdn); else setToday();
+}
+function toggleLang() {
+  lang = lang === 'en' ? 'ml' : 'en';
+  try { localStorage.setItem('isha_lang', lang); } catch (e) {}
+  applyLang();
+}
+
+// ===== Astronomy visuals: moon phase + sun position follow the selected date =====
+Object.assign(I18N.en, { read: 'Read', back: 'Back', class_btn: 'Class', d_today: "Today's Date (Share)", d_share: "Share today's date", d_today_btn: 'Today',
+  sky_sun: 'Sun in <b>{m}</b>', sky_moon: 'Moon age <b>{a}</b> days · <b>{p}%</b> lit' });
+Object.assign(I18N.ml, { read: 'വായിക്കുക', back: 'തിരികെ', class_btn: 'ക്ലാസ്സ്', d_today: 'ഇന്നത്തെ തീയതി (Share)', d_share: 'ഇന്നത്തെ തീയതി ഷെയർ ചെയ്യുക', d_today_btn: 'ഇന്ന്',
+  sky_sun: 'സൂര്യൻ: <b>{m}</b>', sky_moon: 'ചന്ദ്രന്റെ പ്രായം <b>{a}</b> ദിവസം · <b>{p}%</b> പ്രകാശിതം' });
+
+Object.assign(I18N.en, { d_gap: '5–14 Oct 1582 never existed (Julian ended 4 Oct, Gregorian began 15 Oct). Showing 15 Oct 1582.' });
+Object.assign(I18N.ml, { d_gap: '1582 ഒക്ടോബർ 5–14 എന്ന തീയതികൾ ഇല്ല (ജൂലിയൻ ഒക്ടോബർ 4-ന് അവസാനിച്ചു, ഗ്രിഗോറിയൻ 15-ന് തുടങ്ങി). 15 ഒക്ടോബർ 1582 കാണിക്കുന്നു.' });
+const SYNODIC = 29.530588;
+function moonAgeOfJdn(j) { return (((j - 2451550.1) % SYNODIC) + SYNODIC) % SYNODIC; }
+function moonLitPercent(age) { return Math.round((1 - Math.cos(2 * Math.PI * age / SYNODIC)) / 2 * 100); }
+function moonShapeSvg(age, cx, cy, r) {
+  const p = age / SYNODIC, k = Math.cos(2 * Math.PI * p), rx = Math.abs(k) * r;
+  const d = `M${cx} ${cy - r} A${r} ${r} 0 0 1 ${cx} ${cy + r} A${rx.toFixed(2)} ${r} 0 0 ${k > 0 ? 0 : 1} ${cx} ${cy - r}Z`;
+  const flip = p > 0.5 ? ` transform="translate(${2 * cx},0) scale(-1,1)"` : '';
+  return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#14243a" stroke="rgba(255,255,255,0.18)"/><path d="${d}" fill="#f6e7b4"${flip}/>`;
+}
+
+let skyAngle = 0, skyBuilt = false;
+function buildSky() {
+  let s = '<circle class="sky-ring" cx="140" cy="140" r="120"/><circle class="sky-orbit" cx="140" cy="140" r="84"/>';
+  for (let i = 0; i < 12; i++) s += `<line class="sky-tick" x1="140" y1="20" x2="140" y2="32" transform="rotate(${i * 30} 140 140)"/>`;
+  s += '<g id="skySun"><circle class="halo" cx="140" cy="20" r="16" fill="rgba(255,201,64,0.35)"/><circle cx="140" cy="20" r="9" fill="#ffc940"/></g><g id="skyMoon"></g>';
+  document.getElementById('skySvg').innerHTML = s;
+  skyBuilt = true;
+}
+function renderSky(j) {
+  if (!document.getElementById('skySvg')) return;
+  if (!skyBuilt) buildSky();
+  const lon = siderealSunLongitude((j - 0.5) - 5.5 / 24 + MAL_CUTOFF_HOURS / 24, jdnToGreg(j).year);
+  const delta = ((lon - skyAngle + 540) % 360) - 180;
+  skyAngle += delta;
+  document.getElementById('skySun').style.transform = `rotate(${skyAngle}deg)`;
+  const age = moonAgeOfJdn(j);
+  document.getElementById('skyMoon').innerHTML = moonShapeSvg(age, 140, 140, 42);
+  const mal = jdnToMalayalam(j);
+  document.getElementById('skyCaption').innerHTML = t('sky_sun').replace('{m}', MAL_MONTHS[mal.month - 1]) + '<br>' + t('sky_moon').replace('{a}', age.toFixed(1)).replace('{p}', moonLitPercent(age));
+}
+
+// ===== Moon study (Home): phases through the 29.5-day month =====
+Object.assign(I18N.en, { ms_title: 'Moon — 29 days', ms_age: 'Moon age', ms_illum: 'Illuminated', ms_live: 'Today', ms_minus: '-1 day', ms_plus: '+1 day', ms_play: 'Play', ms_pause: 'Pause',
+  ms_grid: 'The 29 days of the Moon (tap a day)', ms_day: 'Day', ms_days: 'd', ms_book_t: 'From the books',
+  ms_note: 'In Tashrih al-Aflak the Moon moves in the first sphere (الفلك الأول), the one nearest the Earth. How much of it is lit depends on its angle from the Sun, so the phases repeat about every 29.5 days (the synodic month). This is why a Hijri month has 29 or 30 days.' });
+Object.assign(I18N.ml, { ms_title: 'ചന്ദ്രൻ — 29 ദിവസം', ms_age: 'ചന്ദ്രന്റെ പ്രായം', ms_illum: 'പ്രകാശിത ഭാഗം', ms_live: 'ഇന്ന്', ms_minus: '-1 ദിവസം', ms_plus: '+1 ദിവസം', ms_play: 'പ്ലേ', ms_pause: 'നിർത്തുക',
+  ms_grid: '29 ദിവസത്തെ ചന്ദ്രക്കലകൾ (ദിവസം തൊടുക)', ms_day: 'ദിവസം', ms_days: 'ദി', ms_book_t: 'കിതാബുകളിൽ നിന്ന്',
+  ms_note: 'തശ്രീഹുൽ അഫ്ലാകിൽ ചന്ദ്രൻ ഭൂമിയോട് ഏറ്റവും അടുത്ത ഒന്നാം ആകാശത്തിൽ (الفلك الأول) സഞ്ചരിക്കുന്നു. സൂര്യനിൽ നിന്നുള്ള കോണിനനുസരിച്ച് ചന്ദ്രന്റെ പ്രകാശിത ഭാഗം മാറുന്നു; ഏകദേശം 29.5 ദിവസത്തിൽ ഇത് ആവർത്തിക്കുന്നു (ചാന്ദ്രമാസം). അതുകൊണ്ടാണ് ഹിജ്റ മാസത്തിന് 29 അല്ലെങ്കിൽ 30 ദിവസം.' });
+const MOON_PHASES = [
+  { max: 1.84, en: 'New Moon', ml: 'അമാവാസി', ar: 'المحاق' }, { max: 5.53, en: 'Waxing Crescent', ml: 'വളരുന്ന ചന്ദ്രക്കല', ar: 'الهلال المتزايد' },
+  { max: 9.22, en: 'First Quarter', ml: 'ആദ്യ അർദ്ധചന്ദ്രൻ', ar: 'التربيع الأول' }, { max: 12.91, en: 'Waxing Gibbous', ml: 'വളരുന്ന മുക്കാൽ ചന്ദ്രൻ', ar: 'الأحدب المتزايد' },
+  { max: 16.61, en: 'Full Moon', ml: 'പൂർണ്ണചന്ദ്രൻ', ar: 'البدر' }, { max: 20.3, en: 'Waning Gibbous', ml: 'തേയുന്ന മുക്കാൽ ചന്ദ്രൻ', ar: 'الأحدب المتناقص' },
+  { max: 23.99, en: 'Last Quarter', ml: 'അവസാന അർദ്ധചന്ദ്രൻ', ar: 'التربيع الأخير' }, { max: 27.68, en: 'Waning Crescent', ml: 'തേയുന്ന ചന്ദ്രക്കല', ar: 'الهلال المتناقص' },
+  { max: 99, en: 'New Moon', ml: 'അമാവാസി', ar: 'المحاق' }];
+function moonPhaseOf(age) { return MOON_PHASES.find(p => age < p.max); }
+function liveMoonAge() { return (((Date.now() / 86400000 + 2440587.5 - 2451550.1) % SYNODIC) + SYNODIC) % SYNODIC; }
+function moonBigSvg(age) {
+  const c = 80, r = 60, p = age / SYNODIC, k = Math.cos(2 * Math.PI * p), rx = Math.abs(k) * r;
+  const d = `M${c} ${c - r} A${r} ${r} 0 0 1 ${c} ${c + r} A${rx.toFixed(2)} ${r} 0 0 ${k > 0 ? 0 : 1} ${c} ${c - r}Z`;
+  const fl = p > 0.5 ? ` transform="translate(${2 * c},0) scale(-1,1)"` : '';
+  const maria = [[-.3,-.35,.22],[.25,-.2,.17],[-.1,.2,.28],[.35,.35,.15],[-.45,.1,.12],[.05,-.6,.1],[.5,-.05,.1]].map(m => `<circle cx="${c + m[0] * r}" cy="${c + m[1] * r}" r="${m[2] * r}" fill="rgba(110,100,85,0.38)"/>`).join('');
+  return `<defs><radialGradient id="msG" cx="40%" cy="35%"><stop offset="0" stop-color="#fffdf0"/><stop offset="1" stop-color="#d9cca8"/></radialGradient><clipPath id="msC"><path d="${d}"${fl}/></clipPath></defs><circle cx="${c}" cy="${c}" r="${r}" fill="#101b30" stroke="rgba(255,255,255,0.18)"/><path d="${d}" fill="url(#msG)"${fl}/><g clip-path="url(#msC)">${maria}</g>`;
+}
+function moonOrbitSvg(age) {
+  const phi = 2 * Math.PI * age / SYNODIC, mx = 80 + 55 * Math.cos(phi), my = 80 - 55 * Math.sin(phi);
+  let rays = '';
+  [60, 80, 100].forEach(y => { rays += `<line x1="150" y1="${y}" x2="128" y2="${y}" stroke="#ffc940" stroke-width="2" stroke-linecap="round"/><path d="M132 ${y - 4} L126 ${y} L132 ${y + 4}" fill="none" stroke="#ffc940" stroke-width="2" stroke-linecap="round"/>`; });
+  return `<circle cx="80" cy="80" r="55" fill="none" stroke="rgba(255,255,255,0.3)" stroke-dasharray="3 5"/>${rays}<circle cx="80" cy="80" r="11" fill="#3b82f6"/><circle cx="77" cy="77" r="4" fill="rgba(255,255,255,0.35)"/><circle cx="${mx.toFixed(1)}" cy="${my.toFixed(1)}" r="9" fill="#1c2b44" stroke="rgba(255,255,255,0.3)"/><path d="M${mx.toFixed(1)} ${(my - 9).toFixed(1)} A9 9 0 0 1 ${mx.toFixed(1)} ${(my + 9).toFixed(1)}Z" fill="#f6e7b4"/>`;
+}
+let msAge = null, msRaf = 0;
+function renderMoonStudy() {
+  if (!document.getElementById('msMoon')) return;
+  if (msAge === null) msAge = liveMoonAge();
+  const age = Math.min(Math.max(msAge, 0), SYNODIC);
+  document.getElementById('msMoon').innerHTML = moonBigSvg(age);
+  document.getElementById('msOrbit').innerHTML = moonOrbitSvg(age);
+  const ph = moonPhaseOf(age);
+  document.getElementById('msName').textContent = lang === 'ml' ? ph.ml + ' (' + ph.en + ')' : ph.en;
+  document.getElementById('msNameAr').textContent = ph.ar;
+  const dd = Math.floor(age), hh = Math.floor((age - dd) * 24), mm = Math.floor(((age - dd) * 24 - hh) * 60);
+  document.getElementById('msAge').textContent = dd + ' ' + t('ms_days') + ' ' + hh + 'h ' + mm + 'm';
+  document.getElementById('msIllum').textContent = (((1 - Math.cos(2 * Math.PI * age / SYNODIC)) / 2) * 100).toFixed(1) + '%';
+  document.getElementById('msSlider').value = Math.min(age, 29.5);
+  const pb = document.getElementById('msPlayBtn');
+  pb.textContent = t(msRaf ? 'ms_pause' : 'ms_play');
+  pb.classList.toggle('on', !!msRaf);
+  const cur = Math.min(29, Math.floor(age) + 1);
+  const grid = document.getElementById('msGrid');
+  if (!grid.children.length || grid.dataset.lang !== lang) {
+    grid.dataset.lang = lang;
+    grid.innerHTML = '';
+    for (let n = 1; n <= 29; n++) {
+      const a = n - 0.5, pct = Math.round((1 - Math.cos(2 * Math.PI * a / SYNODIC)) / 2 * 100);
+      grid.innerHTML += `<button class="ms-tile" data-day="${n}" onclick="moonPickDay(${n})"><span>${t('ms_day')}</span><b>${n}</b><svg viewBox="0 0 40 40">${moonShapeSvg(a, 20, 20, 17)}</svg><span>${pct}%</span></button>`;
+    }
+  }
+  Array.from(grid.children).forEach(b => b.classList.toggle('sel', +b.dataset.day === cur));
+}
+function moonPause() { if (msRaf) { cancelAnimationFrame(msRaf); msRaf = 0; renderMoonStudy(); } }
+function moonPlayToggle() {
+  if (msRaf) { moonPause(); return; }
+  let last = performance.now();
+  const loop = (now) => {
+    msAge = (msAge + (now - last) / 1000 * (SYNODIC / 10)) % SYNODIC;
+    last = now;
+    renderMoonStudy();
+    msRaf = requestAnimationFrame(loop);
+  };
+  msRaf = requestAnimationFrame(loop);
+}
+function onMoonSlider(v) { moonPause(); msAge = parseFloat(v); renderMoonStudy(); }
+function moonStep(d) { moonPause(); msAge = ((Math.floor(msAge) + d + 0.5) % SYNODIC + SYNODIC) % SYNODIC; renderMoonStudy(); }
+function moonLive() { moonPause(); msAge = liveMoonAge(); renderMoonStudy(); }
+function moonPickDay(n) {
+  moonPause(); msAge = n - 0.5; renderMoonStudy();
+  const c = document.querySelector('.ms-card'); if (c && c.scrollIntoView) c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+/* ===== Geocentric positions & rise/set (Schlyter-style elements) ===== */
+const PL_DEG = Math.PI / 180;
+function plRev(x) { return x - Math.floor(x / 360) * 360; }
+const PL_ELS = {
+  sun:     { N: [0, 0], i: [0, 0], w: [282.9404, 4.70935e-5], a: [1, 0], e: [0.016709, -1.151e-9], M: [356.047, 0.9856002585] },
+  moon:    { N: [125.1228, -0.0529538083], i: [5.1454, 0], w: [318.0634, 0.1643573223], a: [60.2666, 0], e: [0.0549, 0], M: [115.3654, 13.0649929509] },
+  mercury: { N: [48.3313, 3.24587e-5], i: [7.0047, 5e-8], w: [29.1241, 1.01444e-5], a: [0.387098, 0], e: [0.205635, 5.59e-10], M: [168.6562, 4.0923344368] },
+  venus:   { N: [76.6799, 2.4659e-5], i: [3.3946, 2.75e-8], w: [54.891, 1.38374e-5], a: [0.72333, 0], e: [0.006773, -1.302e-9], M: [48.0052, 1.6021302244] },
+  mars:    { N: [49.5574, 2.11081e-5], i: [1.8497, -1.78e-8], w: [286.5016, 2.92961e-5], a: [1.523688, 0], e: [0.093405, 2.516e-9], M: [18.6021, 0.5240207766] },
+  jupiter: { N: [100.4542, 2.76854e-5], i: [1.303, -1.557e-7], w: [273.8777, 1.64505e-5], a: [5.20256, 0], e: [0.048498, 4.469e-9], M: [19.895, 0.0830853001] },
+  saturn:  { N: [113.6634, 2.3898e-5], i: [2.4886, -1.081e-7], w: [339.3939, 2.97661e-5], a: [9.55475, 0], e: [0.055546, -9.499e-9], M: [316.967, 0.0334442282] }
+};
+function plEl(b, d) { const o = {}; for (const k in PL_ELS[b]) o[k] = PL_ELS[b][k][0] + PL_ELS[b][k][1] * d; return o; }
+function plHelio(b, d) {
+  const o = plEl(b, d), M = plRev(o.M), e = o.e;
+  let E = M + (e / PL_DEG) * Math.sin(M * PL_DEG) * (1 + e * Math.cos(M * PL_DEG));
+  for (let k = 0; k < 6; k++) E = E - (E - (e / PL_DEG) * Math.sin(E * PL_DEG) - M) / (1 - e * Math.cos(E * PL_DEG));
+  const xv = o.a * (Math.cos(E * PL_DEG) - e), yv = o.a * Math.sqrt(1 - e * e) * Math.sin(E * PL_DEG);
+  const v = Math.atan2(yv, xv) / PL_DEG, r = Math.hypot(xv, yv), vw = (v + o.w) * PL_DEG, N = o.N * PL_DEG, ii = o.i * PL_DEG;
+  return { x: r * (Math.cos(N) * Math.cos(vw) - Math.sin(N) * Math.sin(vw) * Math.cos(ii)), y: r * (Math.sin(N) * Math.cos(vw) + Math.cos(N) * Math.sin(vw) * Math.cos(ii)), z: r * Math.sin(vw) * Math.sin(ii), M: o.M, w: o.w, N: o.N };
+}
+function plPol(p) { return { lon: Math.atan2(p.y, p.x) / PL_DEG, lat: Math.atan2(p.z, Math.hypot(p.x, p.y)) / PL_DEG, r: Math.sqrt(p.x * p.x + p.y * p.y + p.z * p.z) }; }
+function plCart(lon, lat, r) { return { x: r * Math.cos(lat * PL_DEG) * Math.cos(lon * PL_DEG), y: r * Math.cos(lat * PL_DEG) * Math.sin(lon * PL_DEG), z: r * Math.sin(lat * PL_DEG) }; }
+const plS = x => Math.sin(x * PL_DEG), plC = x => Math.cos(x * PL_DEG);
+function plGeo(b, d) {
+  const sun = plHelio('sun', d);
+  if (b === 'sun') return sun;
+  let h = plHelio(b, d);
+  if (b === 'moon') {
+    const Ms = sun.M, Mm = h.M, Lm = h.N + h.w + h.M, Ls = sun.w + sun.M, D = Lm - Ls, F = Lm - h.N, P = plPol(h);
+    P.lon += -1.274 * plS(Mm - 2 * D) + 0.658 * plS(2 * D) - 0.186 * plS(Ms) - 0.059 * plS(2 * Mm - 2 * D) - 0.057 * plS(Mm - 2 * D + Ms) + 0.053 * plS(Mm + 2 * D) + 0.046 * plS(2 * D - Ms) + 0.041 * plS(Mm - Ms) - 0.035 * plS(D) - 0.031 * plS(Mm + Ms) - 0.015 * plS(2 * F - 2 * D) + 0.011 * plS(Mm - 4 * D);
+    P.lat += -0.173 * plS(F - 2 * D) - 0.055 * plS(Mm - F - 2 * D) - 0.046 * plS(Mm + F - 2 * D) + 0.033 * plS(F + 2 * D) + 0.017 * plS(2 * Mm + F);
+    P.r += -0.58 * plC(Mm - 2 * D) - 0.46 * plC(2 * D);
+    return plCart(P.lon, P.lat, P.r);
+  }
+  if (b === 'jupiter' || b === 'saturn') {
+    const Mj = plHelio('jupiter', d).M, Msa = plHelio('saturn', d).M, P = plPol(h);
+    if (b === 'jupiter') P.lon += -0.332 * plS(2 * Mj - 5 * Msa - 67.6) - 0.056 * plS(2 * Mj - 2 * Msa + 21) + 0.042 * plS(3 * Mj - 5 * Msa + 21) - 0.036 * plS(Mj - 2 * Msa) + 0.022 * plC(Mj - Msa) + 0.023 * plS(2 * Mj - 3 * Msa + 52) - 0.016 * plS(Mj - 5 * Msa - 69);
+    else { P.lon += 0.812 * plS(2 * Mj - 5 * Msa - 67.6) - 0.229 * plC(2 * Mj - 4 * Msa - 2) + 0.119 * plS(Mj - 2 * Msa - 3) + 0.046 * plS(2 * Mj - 6 * Msa - 69) + 0.014 * plS(Mj - 3 * Msa + 32); P.lat += -0.02 * plC(2 * Mj - 4 * Msa - 2) + 0.018 * plS(2 * Mj - 6 * Msa - 49); }
+    h = plCart(P.lon, P.lat, P.r);
+  }
+  return { x: h.x + sun.x, y: h.y + sun.y, z: h.z };
+}
+// ecliptic longitude (deg, of date), RA/Dec (deg) for body b at Julian Day jd (UT)
+function plPosition(b, jd) {
+  const d = jd - 2451543.5, g = plGeo(b, d), ecl = (23.4393 - 3.563e-7 * d) * PL_DEG;
+  const ye = g.y * Math.cos(ecl) - g.z * Math.sin(ecl), ze = g.y * Math.sin(ecl) + g.z * Math.cos(ecl);
+  return { lon: plRev(Math.atan2(g.y, g.x) / PL_DEG), ra: plRev(Math.atan2(ye, g.x) / PL_DEG), dec: Math.atan2(ze, Math.hypot(g.x, ye)) / PL_DEG };
+}
+function plAltitude(b, jd, lat, lonE) {
+  const p = plPosition(b, jd), gmst = plRev(280.46061837 + 360.98564736629 * (jd - 2451545.0)), H = (gmst + lonE - p.ra) * PL_DEG;
+  return Math.asin(Math.sin(lat * PL_DEG) * plS(p.dec) + Math.cos(lat * PL_DEG) * plC(p.dec) * Math.cos(H)) / PL_DEG;
+}
+const PL_H0 = { sun: -0.833, moon: 0.125, mercury: -0.567, venus: -0.567, mars: -0.567, jupiter: -0.567, saturn: -0.567 };
+// rise/set events between jd0 and jd1 (UT days): [{t, rise:boolean}]
+function plEvents(b, jd0, jd1, lat, lonE) {
+  const ev = [], step = 1 / 144, h0 = PL_H0[b];
+  let t = jd0, a = plAltitude(b, t, lat, lonE) - h0;
+  while (t < jd1) {
+    const t2 = t + step, a2 = plAltitude(b, t2, lat, lonE) - h0;
+    if ((a < 0) !== (a2 < 0)) {
+      let lo = t, hi = t2, alo = a;
+      for (let k = 0; k < 14; k++) { const m = (lo + hi) / 2, am = plAltitude(b, m, lat, lonE) - h0; if ((am < 0) === (alo < 0)) { lo = m; alo = am; } else hi = m; }
+      ev.push({ t: (lo + hi) / 2, rise: a2 > a });
+    }
+    t = t2; a = a2;
+  }
+  return ev;
+}
+
+// ===== Nine spheres (Tashrih al-Aflak scheme): live positions + rise/set =====
+Object.assign(I18N.en, { sp_title: 'The Nine Spheres', sp_rise: 'Rise', sp_set: 'Set', sp_up: 'above horizon', sp_down: 'below horizon',
+  sp_8: 'Carries the zodiac signs and the fixed stars; moves very slowly.', sp_9: 'Turns once a day, east to west, carrying every sphere with it — this causes sunrise and sunset.',
+  sp_note: 'Positions and rise/set times are calculated for Kochi (IST), for now. Sphere names and order follow the common Ptolemaic scheme; check the wording against your kitab. Tap a sphere to find it on the diagram.' });
+Object.assign(I18N.ml, { sp_title: 'ഒൻപത് ആകാശങ്ങൾ', sp_rise: 'ഉദയം', sp_set: 'അസ്തമയം', sp_up: 'ചക്രവാളത്തിന് മുകളിൽ', sp_down: 'ചക്രവാളത്തിന് താഴെ',
+  sp_8: 'രാശികളെയും സ്ഥിര നക്ഷത്രങ്ങളെയും വഹിക്കുന്നു; വളരെ സാവധാനം ചലിക്കുന്നു.', sp_9: 'ദിവസത്തിൽ ഒരു തവണ കിഴക്കു നിന്ന് പടിഞ്ഞാറോട്ട് കറങ്ങി എല്ലാ ആകാശങ്ങളെയും കൊണ്ടുപോകുന്നു — ഇതാണ് സൂര്യോദയത്തിനും അസ്തമയത്തിനും കാരണം.',
+  sp_note: 'സ്ഥാനങ്ങളും ഉദയാസ്തമയ സമയങ്ങളും കൊച്ചിക്ക് (IST) ഇപ്പോഴത്തേതിനായി കണക്കാക്കിയതാണ്. ആകാശങ്ങളുടെ പേരുകളും ക്രമവും സാധാരണ ടോളമിക് രീതി അനുസരിച്ചാണ്; കിതാബിലെ വാക്കുകളുമായി ഒത്തുനോക്കുക. ഡയഗ്രത്തിൽ കണ്ടെത്താൻ ഒരു ആകാശത്തിൽ തൊടുക.' });
+const SPH_LAT = 11.1833, SPH_LON = 75.95;
+const SPHERES = [
+  { n: 1, k: 'moon', ar: 'فلك القمر', en: 'Sphere of the Moon', ml: 'ചന്ദ്രന്റെ ആകാശം', col: '#e8e4d0' },
+  { n: 2, k: 'mercury', ar: 'فلك عطارد', en: 'Sphere of Mercury', ml: 'ബുധന്റെ ആകാശം', col: '#b9c0d4' },
+  { n: 3, k: 'venus', ar: 'فلك الزهرة', en: 'Sphere of Venus', ml: 'ശുക്രന്റെ ആകാശം', col: '#ffd9a0' },
+  { n: 4, k: 'sun', ar: 'فلك الشمس', en: 'Sphere of the Sun', ml: 'സൂര്യന്റെ ആകാശം', col: '#ffc940' },
+  { n: 5, k: 'mars', ar: 'فلك المريخ', en: 'Sphere of Mars', ml: 'ചൊവ്വയുടെ ആകാശം', col: '#ff6a4d' },
+  { n: 6, k: 'jupiter', ar: 'فلك المشتري', en: 'Sphere of Jupiter', ml: 'വ്യാഴത്തിന്റെ ആകാശം', col: '#f0b27a' },
+  { n: 7, k: 'saturn', ar: 'فلك زحل', en: 'Sphere of Saturn', ml: 'ശനിയുടെ ആകാശം', col: '#d6c28a' },
+  { n: 8, k: '', ar: 'فلك الثوابت', en: 'Sphere of the Fixed Stars', ml: 'സ്ഥിര നക്ഷത്രങ്ങളുടെ ആകാശം', col: '#9ec5ff', note: 'sp_8' },
+  { n: 9, k: '', ar: 'الفلك الأطلس', en: 'The Atlas Sphere', ml: 'അത്ലസ് ആകാശം (ഏറ്റവും പുറത്ത്)', col: '#c9a6ff', note: 'sp_9' }];
+function spTime(jd) {
+  const dt = new Date((jd - 2440587.5) * 86400000 + 5.5 * 3600000), h = dt.getUTCHours(), m = dt.getUTCMinutes();
+  return ((h % 12) || 12) + ':' + String(m).padStart(2, '0') + ' ' + (h < 12 ? 'am' : 'pm');
+}
+let spBuilt = false, spLabelTimer = 0;
+function renderSpheres() {
+  const svg = document.getElementById('spSvg'), list = document.getElementById('spList');
+  if (!svg || !list) return;
+  const nowMs = Date.now(), jd = nowMs / 86400000 + 2440587.5;
+  const midnight = (Math.floor((nowMs + 5.5 * 3600000) / 86400000) * 86400000 - 5.5 * 3600000) / 86400000 + 2440587.5;
+  const R = [26, 40, 54, 68, 82, 96, 110];
+  let s = '<g class="sp-rings">';
+  R.forEach(r => { s += `<circle class="sp-ring" cx="150" cy="150" r="${r}"/>`; });
+  s += '</g><g id="spZodiac"><circle class="sp-ring" cx="150" cy="150" r="124" stroke="rgba(158,197,255,0.55)"/>';
+  for (let i = 0; i < 12; i++) s += `<line x1="150" y1="22" x2="150" y2="30" stroke="rgba(158,197,255,0.7)" stroke-width="1.5" transform="rotate(${i * 30} 150 150)"/>`;
+  s += '</g><g id="spAtlas"><circle class="sp-ring" cx="150" cy="150" r="138" stroke="rgba(201,166,255,0.6)" stroke-dasharray="2 5"/><path d="M150 4 l-6 11 h12z" fill="#c9a6ff"/></g><circle cx="150" cy="150" r="8" fill="#3b82f6"/>';
+  const rows = [];
+  SPHERES.forEach((sp, i) => {
+    let times = '';
+    if (sp.k) {
+      const p = plPosition(sp.k, jd), r = R[i], x = 150 + r * Math.cos(p.lon * PL_DEG), y = 150 - r * Math.sin(p.lon * PL_DEG);
+      s += `<g class="sp-body" id="spb-${sp.k}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${sp.k === 'sun' ? 6.5 : 4.5}" fill="${sp.col}"/></g>`;
+      const ev = plEvents(sp.k, jd - 1.3, jd + 1.3, SPH_LAT, SPH_LON);
+      const today = ev.filter(e => e.t >= midnight && e.t < midnight + 1);
+      const rise = today.find(e => e.rise), set = today.find(e => !e.rise);
+      const up = plAltitude(sp.k, jd, SPH_LAT, SPH_LON) > PL_H0[sp.k];
+      let frac = up ? 0.5 : 0;
+      const pr = ev.filter(e => e.rise && e.t <= jd).pop(), ns = ev.find(e => !e.rise && e.t > jd);
+      if (up && pr && ns) frac = (jd - pr.t) / (ns.t - pr.t);
+      else if (!up) { const lastEv = ev.filter(e => e.t <= jd).pop(); frac = lastEv && !lastEv.rise ? 1 : 0; }
+      frac = Math.min(1, Math.max(0, frac));
+      const bx = (1 - frac) * (1 - frac) * 4 + 2 * (1 - frac) * frac * 48 + frac * frac * 92, by = (1 - frac) * (1 - frac) * 30 + 2 * (1 - frac) * frac * -14 + frac * frac * 30;
+      times = `<svg viewBox="0 0 96 34"><path class="sp-arc" d="M4 30 Q48 -14 92 30"/><circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="4" fill="${sp.col}" opacity="${up ? 1 : 0.35}"/></svg>` +
+        `<span class="t">${t('sp_rise')} ${rise ? spTime(rise.t) : '—'}</span><span class="t">${t('sp_set')} ${set ? spTime(set.t) : '—'}</span><span class="t" style="opacity:.7">${t(up ? 'sp_up' : 'sp_down')}</span>`;
+    } else times = `<span class="t" style="white-space:normal">${t(sp.note)}</span>`;
+    rows.push(`<button class="sp-row" onclick="spFocus('${sp.k}')"><span class="sp-n" style="background:${sp.col}">${sp.n}</span><span class="sp-names"><b>${sp.ar}</b><small>${lang === 'ml' ? sp.ml : sp.en}</small></span><span class="sp-times">${times}</span></button>`);
+  });
+  svg.innerHTML = s + '<text id="spLabel" x="150" y="294" text-anchor="middle" fill="#ffe7a8" font-size="14" font-family="Amiri,serif"></text>';
+  list.innerHTML = rows.join('');
+}
+function spFocus(k) {
+  const sp = SPHERES.find(x => x.k === k), g = document.getElementById('spb-' + k), lab = document.getElementById('spLabel');
+  if (!g || !sp) return;
+  g.classList.remove('hl'); void g.getBoundingClientRect(); g.classList.add('hl');
+  lab.textContent = sp.ar + '  ·  ' + sp.n;
+  clearTimeout(spLabelTimer); spLabelTimer = setTimeout(() => { lab.textContent = ''; g.classList.remove('hl'); }, 3500);
+  const svg = document.getElementById('spSvg'); if (svg.scrollIntoView) svg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+setInterval(() => { if (document.getElementById('tab-home').classList.contains('active')) renderSpheres(); }, 60000);
+
+const HIJRI_AR = ['محرم','صفر','ربيع الأول','ربيع الآخر','جمادى الأولى','جمادى الآخرة','رجب','شعبان','رمضان','شوال','ذو القعدة','ذو الحجة'];
+function arDigits(n) { return String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]); }
+function hideSplash() { const s = document.getElementById('splash'); if (s) s.classList.add('hide'); }
+
+function renderHome() {
+  if (!document.getElementById('homeHijriAr')) return;
+  const p = describeJdn(dateObjToJdn(new Date()));
+  document.getElementById('homeMoon').innerHTML = `<svg viewBox="0 0 60 60">${moonShapeSvg(moonAgeOfJdn(dateObjToJdn(new Date())), 30, 30, 26)}</svg>`;
+  document.getElementById('homeHijriAr').textContent = arDigits(p.h.day) + ' ' + HIJRI_AR[p.h.month - 1] + ' ' + arDigits(p.h.year);
+  document.getElementById('homeHijriMl').textContent = p.h.day + ' ' + HIJRI_MONTHS[p.h.month - 1] + ' ' + p.h.year + ' • ' + p.wk;
+  document.getElementById('homeGreg').textContent = p.gregText;
+  document.getElementById('homeMal').textContent = p.mal.day + ' ' + MAL_MONTHS[p.mal.month - 1] + ' ' + p.mal.year;
+  renderMoonStudy();
+  renderSpheres();
+}
+
+function jumpToKitabPlaylist() {
+  closeModal('readerModal');
+  goTab('class');
+  if (activeReaderPlaylistId) {
+    setTimeout(() => {
+      if (allPlaylistsForView().find(p => p.id === activeReaderPlaylistId)) openPlaylist(activeReaderPlaylistId);
+    }, 60);
+  }
+}
+
+function getEmbedUrl(url) {
+  try {
+    const u = new URL(url);
+    if (u.searchParams.get('list')) {
+      return 'https://www.youtube.com/embed/videoseries?list=' + u.searchParams.get('list');
+    }
+    if (u.hostname.includes('youtu.be')) {
+      return 'https://www.youtube.com/embed/' + u.pathname.slice(1);
+    }
+    if (u.searchParams.get('v')) {
+      return 'https://www.youtube.com/embed/' + u.searchParams.get('v');
+    }
+  } catch(e) {}
+  return url;
+}
+
+// ===== Playlist icons / colours (admin) =====
+const PL_ICONS = ['📖','📚','🕌','🕋','☪️','🌙','⭐','📿','🤲','📜','✍️','🖋️','🎓','🧠','⚖️','🧮','🗣️','🎧','🏛️','🌍','💡','❤️','🔬','📝','ع','ف','ق','ح','ص','ض','അ','अ'];
+const PL_COLORS = ['#4f9bff','#dd6bff','#ff4d4d','#b57bff','#ff6a00','#66c4ff','#34d399','#ffc940','#3fe3e8','#f472b6'];
+let plFormIcon = '📚';
+let plFormColor = PL_COLORS[0];
+let editingPlaylistId = null;
+
+function escHtml(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function plHash(str) {
+  let h = 0;
+  for (let i = 0; i < str.length; i++) h = (h * 31 + str.charCodeAt(i)) >>> 0;
+  return h;
+}
+function plIconOf(pl) { return pl.icon || '📚'; }
+function plColorOf(pl) { return pl.color || PL_COLORS[plHash(String(pl.id)) % PL_COLORS.length]; }
+
+function updatePlaylistPreview() {
+  const el = document.getElementById('plPreviewIcon');
+  if (!el) return;
+  el.textContent = plFormIcon;
+  el.style.background = plFormColor;
+  document.getElementById('plPreviewName').textContent = document.getElementById('newPlaylistTitle').value.trim() || 'പ്ലേലിസ്റ്റിന്റെ പേര്';
+  document.querySelectorAll('#plIconPicker .pl-pick').forEach(b => b.classList.toggle('sel', b.dataset.icon === plFormIcon));
+  document.querySelectorAll('#plColorPicker .pl-swatch').forEach(b => b.classList.toggle('sel', b.dataset.color === plFormColor));
+}
+
+function onPlaylistCustomIcon() {
+  const v = Array.from(document.getElementById('newPlaylistIconCustom').value.trim()).slice(0, 2).join('');
+  plFormIcon = v || '📚';
+  updatePlaylistPreview();
+}
+
+function initPlaylistPicker() {
+  const ip = document.getElementById('plIconPicker');
+  const cp = document.getElementById('plColorPicker');
+  if (!ip || !cp) return;
+  ip.innerHTML = '';
+  cp.innerHTML = '';
+  PL_ICONS.forEach(ic => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'pl-pick';
+    b.dataset.icon = ic;
+    b.textContent = ic;
+    b.addEventListener('click', () => {
+      plFormIcon = ic;
+      document.getElementById('newPlaylistIconCustom').value = '';
+      updatePlaylistPreview();
+    });
+    ip.appendChild(b);
+  });
+  PL_COLORS.forEach(c => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'pl-swatch';
+    b.dataset.color = c;
+    b.style.background = c;
+    b.addEventListener('click', () => { plFormColor = c; updatePlaylistPreview(); });
+    cp.appendChild(b);
+  });
+  document.getElementById('newPlaylistTitle').addEventListener('input', updatePlaylistPreview);
+  updatePlaylistPreview();
+}
+
+function resetPlaylistForm() {
+  editingPlaylistId = null;
+  plFormIcon = '📚';
+  plFormColor = PL_COLORS[0];
+  document.getElementById('newPlaylistTitle').value = '';
+  document.getElementById('newPlaylistIconCustom').value = '';
+  document.getElementById('createPlaylistBtn').textContent = '+ പുതിയ പ്ലേലിസ്റ്റ് ഉണ്ടാക്കുക';
+  document.getElementById('cancelPlaylistEditBtn').style.display = 'none';
+  updatePlaylistPreview();
+}
+
+function editPlaylist(id) {
+  const pl = playlists.find(p => p.id === id);
+  if (!pl) return;
+  editingPlaylistId = id;
+  document.getElementById('newPlaylistTitle').value = pl.title;
+  const sel = document.getElementById('newPlaylistKitabSelect');
+  sel.value = pl.kitabId || '';
+  plFormIcon = plIconOf(pl);
+  plFormColor = plColorOf(pl);
+  document.getElementById('newPlaylistIconCustom').value = PL_ICONS.includes(plFormIcon) ? '' : plFormIcon;
+  document.getElementById('createPlaylistBtn').textContent = '✔ മാറ്റങ്ങൾ സേവ് ചെയ്യുക';
+  document.getElementById('cancelPlaylistEditBtn').style.display = 'block';
+  updatePlaylistPreview();
+  document.getElementById('newPlaylistTitle').scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function createPlaylist() {
+  const title = document.getElementById('newPlaylistTitle').value.trim();
+  const kitabId = document.getElementById('newPlaylistKitabSelect').value;
+  if (!title) { showToast('പ്ലേലിസ്റ്റിന്റെ പേര് നൽകുക'); return; }
+
+  if (editingPlaylistId) {
+    const pid = editingPlaylistId;
+    playlists = playlists.map(p => p.id === pid ? { ...p, title, kitabId, icon: plFormIcon, color: plFormColor } : p);
+    kitabs = kitabs.map(k => {
+      if (kitabId && k.id === kitabId) return { ...k, playlistId: pid };
+      if (k.playlistId === pid && k.id !== kitabId) return { ...k, playlistId: '' };
+      return k;
+    });
+    pushKitabsToCloud();
+    pushPlaylistsToCloud();
+    resetPlaylistForm();
+    renderKitabs();
+    renderVideos();
+    renderAdminManage();
+    showToast('പ്ലേലിസ്റ്റ് മാറ്റങ്ങൾ സേവ് ചെയ്തു');
+    return;
+  }
+
+  const newPl = { id: 'pl' + Date.now(), title, kitabId, icon: plFormIcon, color: plFormColor };
+  playlists.unshift(newPl);
+  if (kitabId) {
+    kitabs = kitabs.map(k => k.id === kitabId ? { ...k, playlistId: newPl.id } : k);
+    pushKitabsToCloud();
+  }
+  pushPlaylistsToCloud();
+  resetPlaylistForm();
+  renderKitabs();
+  renderVideos();
+  renderAdminManage();
+  showToast('പുതിയ പ്ലേലിസ്റ്റ് ചേർത്തു');
+}
+
+// ===== Class tab: icon grid, playlist screen, clean YouTube player =====
+let openPlaylistId = '';
+let currentLessonId = '';
+let lessonEndHandled = false;
+
+function allPlaylistsForView() {
+  if (playlists.length) return playlists;
+  return videos.length ? [{ id: 'pl_default', title: 'പൊതുവായ ക്ലാസ്സുകൾ', kitabId: '' }] : [];
+}
+function lessonsOf(plId) {
+  const all = allPlaylistsForView();
+  const firstId = all[0] && all[0].id;
+  // stored newest-first; show in the order they were added (Part 1, Part 2, ...)
+  return videos.filter(v => (v.playlistId || firstId) === plId).slice().reverse();
+}
+
+function ytIdFromUrl(url) {
+  try {
+    const u = new URL(String(url).trim());
+    if (u.hostname.includes('youtu.be')) return u.pathname.slice(1).split('/')[0];
+    if (u.searchParams.get('v')) return u.searchParams.get('v');
+    const m = u.pathname.match(/\/(embed|shorts|live)\/([^/?]+)/);
+    if (m) return m[2];
+  } catch (e) {}
+  return '';
+}
+function buildPlayerUrl(url) {
+  let list = '';
+  try { list = new URL(String(url).trim()).searchParams.get('list') || ''; } catch (e) {}
+  const id = ytIdFromUrl(url);
+  let params = 'autoplay=1&rel=0&modestbranding=1&iv_load_policy=3&playsinline=1&fs=1&enablejsapi=1';
+  if (/^https?:$/.test(location.protocol)) params += '&origin=' + encodeURIComponent(location.origin);
+  if (id) return 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?' + params;
+  if (list) return 'https://www.youtube-nocookie.com/embed/videoseries?list=' + encodeURIComponent(list) + '&' + params;
+  return getEmbedUrl(url);
+}
+
+function renderVideos() {
+  if (typeof renderHome === 'function') renderHome();
+  const container = document.getElementById('videoList');
+  container.innerHTML = '';
+  const list = allPlaylistsForView();
+  if (!list.length) {
+    container.innerHTML = '<div class="pl-empty">' + t('empty_classes') + '</div>';
+  }
+  list.forEach(pl => {
+    container.innerHTML += `
+      <button class="pl-tile" onclick="openPlaylist('${escHtml(pl.id)}')">
+        <div class="pl-icon" style="background:${plColorOf(pl)};">${escHtml(plIconOf(pl))}</div>
+        <div class="pl-name">${escHtml(pl.title)}</div>
+      </button>`;
+  });
+  if (openPlaylistId) {
+    if (!list.find(p => p.id === openPlaylistId)) closePlaylist(); else renderPlaylistDetail();
+  }
+}
+
+function showPlayerPlaceholder(text) {
+  const box = document.getElementById('plPlayer');
+  box.innerHTML = `<button class="pl-player-ph" onclick="playFirstOrCurrent()"><div class="pl-play">▶</div><div>${escHtml(text)}</div></button>`;
+}
+
+function renderPlaylistDetail() {
+  const pl = allPlaylistsForView().find(p => p.id === openPlaylistId);
+  if (!pl) return;
+  const icon = document.getElementById('plDetailIcon');
+  icon.textContent = plIconOf(pl);
+  icon.style.background = plColorOf(pl);
+  document.getElementById('plDetailTitle').textContent = pl.title;
+  const kitabObj = kitabs.find(k => k.id === pl.kitabId);
+  document.getElementById('plDetailBadge').innerHTML = kitabObj ? `<div class="playlist-badge" style="margin:4px 0 0;">${escHtml(kitabObj.title)}</div>` : '';
+
+  const lessons = lessonsOf(pl.id);
+  const box = document.getElementById('plLessonList');
+  if (!lessons.length) {
+    box.innerHTML = '<p class="helper-text">' + t('no_videos_pl') + '</p>';
+  } else {
+    box.innerHTML = lessons.map((v, i) => `
+      <button class="pl-lesson${v.id === currentLessonId ? ' playing' : ''}" onclick="playLesson('${escHtml(v.id)}')">
+        <span class="pl-lesson-ic">${i + 1}</span>
+        <span>${escHtml(v.title)}</span>
+      </button>`).join('');
+  }
+  if (!currentLessonId && !document.querySelector('#plPlayer iframe')) {
+    showPlayerPlaceholder(lessons.length ? t('tap_watch') : t('no_videos'));
+  }
+}
+
+function openPlaylist(id) {
+  openPlaylistId = id;
+  currentLessonId = '';
+  document.getElementById('plNowTitle').textContent = '';
+  document.getElementById('plPlayer').innerHTML = '';
+  document.getElementById('classGridView').style.display = 'none';
+  document.getElementById('classDetailView').style.display = 'block';
+  renderPlaylistDetail();
+  window.scrollTo(0, 0);
+  try { history.pushState({ plOpen: 1 }, ''); } catch (e) {}
+}
+
+function stopPlayer() {
+  currentLessonId = '';
+  const box = document.getElementById('plPlayer');
+  if (box) box.innerHTML = '';
+  const now = document.getElementById('plNowTitle');
+  if (now) now.textContent = '';
+}
+
+function closePlaylist(fromPop) {
+  stopPlayer();
+  openPlaylistId = '';
+  document.getElementById('classDetailView').style.display = 'none';
+  document.getElementById('classGridView').style.display = 'block';
+  if (!fromPop) {
+    try { if (history.state && history.state.plOpen) history.back(); } catch (e) {}
+  }
+}
+window.addEventListener('popstate', () => { if (openPlaylistId) closePlaylist(true); });
+
+function playLesson(id) {
+  const v = videos.find(x => x.id === id);
+  if (!v) return;
+  currentLessonId = id;
+  lessonEndHandled = false;
+  const box = document.getElementById('plPlayer');
+  box.innerHTML = '';
+  const f = document.createElement('iframe');
+  f.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
+  f.setAttribute('allowfullscreen', '');
+  f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+  f.onload = () => {
+    try { f.contentWindow.postMessage(JSON.stringify({ event: 'listening', id: 1, channel: 'widget' }), '*'); } catch (e) {}
+  };
+  f.src = buildPlayerUrl(v.url);
+  box.appendChild(f);
+  document.getElementById('plNowTitle').textContent = v.title;
+  renderPlaylistDetail();
+}
+
+function playFirstOrCurrent() {
+  const lessons = lessonsOf(openPlaylistId);
+  if (!lessons.length) return;
+  playLesson(currentLessonId && lessons.find(l => l.id === currentLessonId) ? currentLessonId : lessons[0].id);
+}
+
+function onLessonEnded() {
+  if (lessonEndHandled || !currentLessonId) return;
+  lessonEndHandled = true;
+  const lessons = lessonsOf(openPlaylistId);
+  const idx = lessons.findIndex(l => l.id === currentLessonId);
+  if (idx >= 0 && idx < lessons.length - 1) {
+    playLesson(lessons[idx + 1].id);
+  } else {
+    // remove the player so YouTube's end-screen suggestions are never shown
+    const box = document.getElementById('plPlayer');
+    box.innerHTML = '';
+    showPlayerPlaceholder(t('class_end'));
+    renderPlaylistDetail();
+  }
+}
+
+window.addEventListener('message', (e) => {
+  if (!e.origin || e.origin.indexOf('youtube') === -1) return;
+  let d = e.data;
+  if (typeof d === 'string') { try { d = JSON.parse(d); } catch (err) { return; } }
+  if (!d) return;
+  if (d.event === 'onStateChange' && d.info === 0) onLessonEnded();
+  else if (d.event === 'infoDelivery' && d.info && d.info.playerState === 0) onLessonEnded();
+});
+
+function saveNote() {
+  const kitab = document.getElementById('noteKitabSelect').value;
+  const title = document.getElementById('noteTitle').value.trim();
+  const body = document.getElementById('noteBody').value.trim();
+  if (!title && !body) { showToast('നോട്ട് എഴുതുക'); return; }
+  notes.unshift({ id: Date.now().toString(), kitab, title: title || 'കുറിപ്പ്', body, date: new Date().toLocaleDateString() });
+  localStorage.setItem('isha_notes', JSON.stringify(notes));
+  document.getElementById('noteTitle').value = '';
+  document.getElementById('noteBody').value = '';
+  renderNotes();
+  showToast('നോട്ട് സേവ് ചെയ്തു');
+}
+
+function deleteNote(id) {
+  notes = notes.filter(n => n.id !== id);
+  localStorage.setItem('isha_notes', JSON.stringify(notes));
+  renderNotes();
+}
+
+function renderNotes() {
+  const box = document.getElementById('noteList');
+  box.innerHTML = '';
+  if (!notes.length) {
+    box.innerHTML = '<p class="helper-text" style="text-align:center;">ഇതുവരെ നോട്ടുകളൊന്നും ചേർത്തിട്ടില്ല.</p>';
+    return;
+  }
+  notes.forEach(n => {
+    box.innerHTML += `
+      <div class="card">
+        <div class="card-title"><span>${n.title}</span><span class="badge">${n.kitab}</span></div>
+        <p style="font-size:13px; margin-bottom:8px; white-space:pre-wrap;">${n.body}</p>
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span class="helper-text">${n.date}</span>
+          <button class="btn btn-sm btn-danger" onclick="deleteNote('${n.id}')">നീക്കം ചെയ്യുക</button>
+        </div>
+      </div>`;
+  });
+}
+
+function handlePdfFileSelect(event) {
+  const file = event.target.files && event.target.files[0];
+  const infoEl = document.getElementById('selectedPdfInfo');
+  if (!file) {
+    chosenPdfDataUrl = '';
+    chosenPdfName = '';
+    if (infoEl) infoEl.textContent = '';
+    return;
+  }
+  if (file.size > 4 * 1024 * 1024) {
+    showToast('ഫയൽ 4MB-ൽ താഴെ ആയിരിക്കണം');
+  }
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    chosenPdfDataUrl = e.target.result;
+    chosenPdfName = file.name;
+    if (infoEl) infoEl.textContent = '✅ തിരഞ്ഞെടുത്ത PDF: ' + file.name;
+  };
+  reader.readAsDataURL(file);
+}
+
+function populateAdminDropdowns() {
+  const kSel = document.getElementById('newKitabPlaylistSelect');
+  const plKitabSel = document.getElementById('newPlaylistKitabSelect');
+  const targetPlSel = document.getElementById('targetPlaylistSelect');
+
+  if (kSel) {
+    kSel.innerHTML = '<option value="">പ്ലേലിസ്റ്റ് ബന്ധിപ്പിക്കേണ്ടതില്ല</option>';
+    playlists.forEach(p => {
+      kSel.innerHTML += `<option value="${p.id}">പ്ലേലിസ്റ്റ്: ${p.title}</option>`;
+    });
+  }
+  if (plKitabSel) {
+    plKitabSel.innerHTML = '<option value="">ഏത് കിതാബിനുമല്ല (പൊതുവായത്)</option>';
+    kitabs.forEach(k => {
+      plKitabSel.innerHTML += `<option value="${k.id}">കിതാബ്: ${k.title}</option>`;
+    });
+  }
+  if (targetPlSel) {
+    targetPlSel.innerHTML = '';
+    if (!playlists.length) {
+      targetPlSel.innerHTML = '<option value="">ആദ്യം ഒരു പ്ലേലിസ്റ്റ് ഉണ്ടാക്കുക</option>';
+    } else {
+      playlists.forEach(p => {
+        targetPlSel.innerHTML += `<option value="${p.id}">${p.title}</option>`;
+      });
+    }
+  }
+}
+
+function handleCoverPhotoSelect(event) {
+  const file = event.target.files && event.target.files[0];
+  const infoEl = document.getElementById('selectedCoverInfo');
+  if (!file) {
+    chosenCoverDataUrl = '';
+    if (infoEl) infoEl.textContent = '';
+    return;
+  }
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    const img = new Image();
+    img.onload = function() {
+      const canvas = document.createElement('canvas');
+      const maxW = 500;
+      const scale = img.width > maxW ? (maxW / img.width) : 1;
+      canvas.width = Math.round(img.width * scale);
+      canvas.height = Math.round(img.height * scale);
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+      chosenCoverDataUrl = canvas.toDataURL('image/jpeg', 0.75);
+      if (infoEl) infoEl.textContent = '✅ തിരഞ്ഞെടുത്ത ഫോട്ടോ: ' + file.name;
+    };
+    img.onerror = function() {
+      chosenCoverDataUrl = e.target.result;
+      if (infoEl) infoEl.textContent = '✅ തിരഞ്ഞെടുത്ത ഫോട്ടോ: ' + file.name;
+    };
+    img.src = e.target.result;
+  };
+  reader.readAsDataURL(file);
+}
+
+function addKitab() {
+  const title = document.getElementById('newKitabTitle').value.trim();
+  const author = document.getElementById('newKitabAuthor').value.trim() || 'Isha-athululoom';
+  const typedUrl = document.getElementById('newKitabUrl').value.trim();
+  const finalUrl = chosenPdfDataUrl || typedUrl;
+  const typedCover = document.getElementById('newKitabCover').value.trim();
+  const cover = chosenCoverDataUrl || typedCover;
+  const playlistId = document.getElementById('newKitabPlaylistSelect').value;
+
+  if (!title || !finalUrl) { showToast('കിതാബിന്റെ പേരും PDF ഫയലോ ലിങ്കോ നൽകുക'); return; }
+  const newId = 'k' + Date.now();
+  kitabs.unshift({ id: newId, title, author, url: finalUrl, cover, playlistId });
+  pushKitabsToCloud();
+
+  document.getElementById('newKitabTitle').value = '';
+  document.getElementById('newKitabAuthor').value = '';
+  document.getElementById('newKitabUrl').value = '';
+  document.getElementById('newKitabCover').value = '';
+  const fileInp = document.getElementById('newKitabFile');
+  if (fileInp) fileInp.value = '';
+  const coverInp = document.getElementById('newKitabCoverFile');
+  if (coverInp) coverInp.value = '';
+  chosenPdfDataUrl = '';
+  chosenPdfName = '';
+  chosenCoverDataUrl = '';
+  const infoEl = document.getElementById('selectedPdfInfo');
+  if (infoEl) infoEl.textContent = '';
+  const coverInfoEl = document.getElementById('selectedCoverInfo');
+  if (coverInfoEl) coverInfoEl.textContent = '';
+
+  renderKitabs();
+  renderAdminManage();
+  showToast('കിതാബ് ചേർത്തു');
+}
+
+function addVideo() {
+  const title = document.getElementById('newVideoTitle').value.trim();
+  const url = document.getElementById('newVideoUrl').value.trim();
+  let playlistId = document.getElementById('targetPlaylistSelect').value;
+  if (!title || !url) { showToast('തലക്കെട്ടും YouTube ലിങ്കും നൽകുക'); return; }
+  if (!playlistId) {
+    if (!playlists.length) {
+      playlistId = 'pl' + Date.now();
+      playlists.unshift({ id: playlistId, title: 'ക്ലാസ്സ് പ്ലേലിസ്റ്റ്', kitabId: '' });
+      pushPlaylistsToCloud();
+    } else {
+      playlistId = playlists[0].id;
+    }
+  }
+  videos.unshift({ id: 'v' + Date.now(), title, url, playlistId });
+  pushVideosToCloud();
+  document.getElementById('newVideoTitle').value = '';
+  document.getElementById('newVideoUrl').value = '';
+  renderVideos();
+  renderAdminManage();
+  showToast('വീഡിയോ ചേർത്തു');
+}
+
+function deleteItem(type, id) {
+  if (type === 'kitab') {
+    kitabs = kitabs.filter(k => k.id !== id);
+    pushKitabsToCloud();
+    renderKitabs();
+  } else if (type === 'playlist') {
+    playlists = playlists.filter(p => p.id !== id);
+    videos = videos.filter(v => v.playlistId !== id);
+    pushPlaylistsToCloud();
+    pushVideosToCloud();
+    renderVideos();
+  } else {
+    videos = videos.filter(v => v.id !== id);
+    pushVideosToCloud();
+    renderVideos();
+  }
+  renderAdminManage();
+}
+
+function renderAdminManage() {
+  populateAdminDropdowns();
+  const div = document.getElementById('adminManageList');
+  div.innerHTML = '';
+  kitabs.forEach(k => {
+    div.innerHTML += `<div class="playlist-item-row">
+      <span>📖 ${k.title}</span>
+      <button class="btn btn-sm btn-danger" onclick="deleteItem('kitab','${k.id}')">✕</button>
+    </div>`;
+  });
+  playlists.forEach(p => {
+    const count = videos.filter(v => v.playlistId === p.id).length;
+    div.innerHTML += `<div class="playlist-item-row">
+      <span>${escHtml(plIconOf(p))} ${p.title} (${count} വീഡിയോ)</span>
+      <span style="display:flex; gap:6px;">
+        <button class="btn btn-sm btn-secondary" onclick="editPlaylist('${p.id}')">✏️</button>
+        <button class="btn btn-sm btn-danger" onclick="deleteItem('playlist','${p.id}')">✕</button>
+      </span>
+    </div>`;
+  });
+  videos.forEach(v => {
+    const pl = playlists.find(p => p.id === v.playlistId);
+    div.innerHTML += `<div class="playlist-item-row">
+      <span>▶️ ${v.title} ${pl ? '(' + pl.title + ')' : ''}</span>
+      <button class="btn btn-sm btn-danger" onclick="deleteItem('video','${v.id}')">✕</button>
+    </div>`;
+  });
+}
+
+function initDateSelectors() {
+  const hd = document.getElementById('hijriDay');
+  const md = document.getElementById('malDay');
+  for (let i = 1; i <= 30; i++) hd.innerHTML += `<option value="${i}">${i}</option>`;
+  for (let i = 1; i <= 32; i++) md.innerHTML += `<option value="${i}">${i}</option>`;
+  const hm = document.getElementById('hijriMonth');
+  HIJRI_MONTHS.forEach((m, idx) => hm.innerHTML += `<option value="${idx+1}">${m}</option>`);
+  const mm = document.getElementById('malMonth');
+  MAL_MONTHS.forEach((m, idx) => mm.innerHTML += `<option value="${idx+1}">${m}</option>`);
+  const jd = document.getElementById('julDay');
+  for (let i = 1; i <= 31; i++) jd.innerHTML += `<option value="${i}">${i}</option>`;
+  const jm = document.getElementById('julMonth');
+  JULIAN_MONTHS.forEach((m, idx) => jm.innerHTML += `<option value="${idx+1}">${m}</option>`);
+  document.getElementById('hijriOffset').value = String(hijriOffset);
+}
+
+/* ===== Date core (any year, JDN based) ===== */
+function gregToJdn(y, m, d) {
+  const a = Math.floor((14 - m) / 12);
+  const yy = y + 4800 - a;
+  const mm = m + 12 * a - 3;
+  return d + Math.floor((153 * mm + 2) / 5) + 365 * yy + Math.floor(yy / 4) - Math.floor(yy / 100) + Math.floor(yy / 400) - 32045;
+}
+function jdnToGreg(j) {
+  const a = j + 32044;
+  const b = Math.floor((4 * a + 3) / 146097);
+  const c = a - Math.floor(146097 * b / 4);
+  const d = Math.floor((4 * c + 3) / 1461);
+  const e = c - Math.floor(1461 * d / 4);
+  const m = Math.floor((5 * e + 2) / 153);
+  return { day: e - Math.floor((153 * m + 2) / 5) + 1, month: m + 3 - 12 * Math.floor(m / 10), year: 100 * b + d - 4800 + Math.floor(m / 10) };
+}
+function jdnWeekday(j) { return (((j + 1) % 7) + 7) % 7; }
+
+/* ---- Hijri ---- */
+function islamicToJdn(y, m, d) {
+  return d + Math.ceil(29.5 * (m - 1)) + (y - 1) * 354 + Math.floor((3 + 11 * y) / 30) + 1948439;
+}
+function jdnToHijriTabular(j) {
+  const y = Math.floor((30 * (j - 1948440) + 10646) / 10631);
+  const start = islamicToJdn(y, 1, 1);
+  const m = Math.min(12, Math.ceil((j - 29 - start) / 29.5) + 1);
+  return { day: j - islamicToJdn(y, m, 1) + 1, month: m, year: y };
+}
+const UQ_MIN_JDN = gregToJdn(1883, 1, 1);
+const UQ_MAX_JDN = gregToJdn(2173, 1, 1);
+function jdnToHijriBase(j) {
+  if (j >= UQ_MIN_JDN && j <= UQ_MAX_JDN) {
+    try {
+      const dt = new Date((j - 2440588) * 86400000 + 43200000);
+      const parts = new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', { day: 'numeric', month: 'numeric', year: 'numeric', timeZone: 'UTC' }).formatToParts(dt);
+      const day = parseInt(parts.find(p => p.type === 'day').value, 10);
+      const month = parseInt(parts.find(p => p.type === 'month').value, 10);
+      const year = parseInt(parts.find(p => p.type === 'year').value, 10);
+      if (year >= 1300 && year <= 1600 && month >= 1 && month <= 12 && day >= 1 && day <= 30) return { day, month, year };
+    } catch (e) {}
+  }
+  return jdnToHijriTabular(j);
+}
+function jdnToHijri(j, offsetDays) { return jdnToHijriBase(j + (offsetDays || 0)); }
+function hijriToJdn(y, m, d, offsetDays) {
+  const est = islamicToJdn(y, m, d);
+  let found = null;
+  for (let dd = d; dd >= 1 && found === null; dd--) {
+    const e2 = islamicToJdn(y, m, dd);
+    for (let k = -3; k <= 3; k++) {
+      const h = jdnToHijriBase(e2 + k);
+      if (h.year === y && h.month === m && h.day === dd) { found = e2 + k; break; }
+    }
+    if (dd < d - 2) break;
+  }
+  if (found === null) found = est;
+  return found - (offsetDays || 0);
+}
+
+/* ---- Malayalam (Kollavarsham) : sidereal sun based ---- */
+function deltaTSeconds(year) {
+  if (year < 500) { const u = year / 100; return 10583.6 - 1014.41 * u + 33.78311 * u * u - 5.952053 * Math.pow(u, 3) - 0.1798452 * Math.pow(u, 4) + 0.022174192 * Math.pow(u, 5) + 0.0090316521 * Math.pow(u, 6); }
+  if (year < 1600) { const u = (year - 1000) / 100; return 1574.2 - 556.01 * u + 71.23472 * u * u + 0.319781 * Math.pow(u, 3) - 0.8503463 * Math.pow(u, 4) - 0.005050998 * Math.pow(u, 5) + 0.0083572073 * Math.pow(u, 6); }
+  if (year < 1900) return 10;
+  if (year < 2150) { const t = year - 2000; return 62.92 + 0.32217 * t + 0.005589 * t * t; }
+  const u = (year - 1820) / 100; return -20 + 32 * u * u;
+}
+const MAL_CUTOFF_HOURS = 13.5; // IST, local time of day used to decide the month's first day
+function siderealSunLongitude(jdUT, year) {
+  const jd = jdUT + deltaTSeconds(year) / 86400;
+  const T = (jd - 2451545.0) / 36525;
+  const rad = Math.PI / 180;
+  const L0 = 280.46646 + 36000.76983 * T + 0.0003032 * T * T;
+  const M = 357.52911 + 35999.05029 * T - 0.0001537 * T * T;
+  const C = (1.914602 - 0.004817 * T - 0.000014 * T * T) * Math.sin(M * rad) + (0.019993 - 0.000101 * T) * Math.sin(2 * M * rad) + 0.000289 * Math.sin(3 * M * rad);
+  let lon = L0 + C - 0.00569;
+  const ayan = 23.85306 + (5028.796195 * T + 1.1054348 * T * T) / 3600;
+  lon = (lon - ayan) % 360;
+  return lon < 0 ? lon + 360 : lon;
+}
+function malRashiOfJdn(j) {
+  const jdCut = (j - 0.5) - 5.5 / 24 + MAL_CUTOFF_HOURS / 24;
+  const g = jdnToGreg(j);
+  return Math.floor(siderealSunLongitude(jdCut, g.year) / 30) % 12;
+}
+function chingamStartJdn(G) {
+  const guess = gregToJdn(G, 8, 17) + Math.round((G - 2026) * 0.01386);
+  for (let j = guess - 15; j <= guess + 15; j++) {
+    if (malRashiOfJdn(j) === 4 && malRashiOfJdn(j - 1) === 3) return j;
+  }
+  return guess;
+}
+function jdnToMalayalam(j) {
+  const r = malRashiOfJdn(j);
+  let start = j;
+  while (malRashiOfJdn(start - 1) === r) start--;
+  const g = jdnToGreg(j);
+  const c = chingamStartJdn(g.year);
+  return { day: j - start + 1, month: ((r - 4 + 12) % 12) + 1, year: j >= c ? g.year - 824 : g.year - 825 };
+}
+function malToJdn(y, m, d) {
+  const G = y + 824;
+  const c = chingamStartJdn(G);
+  const est = c + Math.round(30.4368 * (m - 1));
+  let start = null;
+  for (let k = -22; k <= 22; k++) {
+    const jj = est + k;
+    if (jdnToMalayalam(jj).month === m && jdnToMalayalam(jj - 1).month !== m) { start = jj; break; }
+  }
+  if (start === null) start = est;
+  let len = 32;
+  for (let k = 28; k <= 33; k++) { if (jdnToMalayalam(start + k).month !== m) { len = k; break; } }
+  return start + Math.min(d, len) - 1;
+}
+
+const JULIAN_MONTHS = ['ജനുവരി', 'ഫെബ്രുവരി', 'മാർച്ച്', 'ഏപ്രിൽ', 'മേയ്', 'ജൂൺ', 'ജൂലൈ', 'ഓഗസ്റ്റ്', 'സെപ്റ്റംബർ', 'ഒക്ടോബർ', 'നവംബർ', 'ഡിസംബർ'];
+
+function julianToJdn(y, m, d) {
+  const a = Math.floor((14 - m) / 12);
+  const yy = y + 4800 - a;
+  const mm = m + 12 * a - 3;
+  return d + Math.floor((153 * mm + 2) / 5) + 365 * yy + Math.floor(yy / 4) - 32083;
+}
+function jdnToJulian(j) {
+  const c = j + 32082;
+  const d = Math.floor((4 * c + 3) / 1461);
+  const e = c - Math.floor(1461 * d / 4);
+  const m = Math.floor((5 * e + 2) / 153);
+  return { day: e - Math.floor((153 * m + 2) / 5) + 1, month: m + 3 - 12 * Math.floor(m / 10), year: d - 4800 + Math.floor(m / 10) };
+}
+// supported: from 1 Jan of year 0 (Julian) up to 31 Dec 9999 (Gregorian)
+function jdnInSupportedRange(j) {
+  return j >= julianToJdn(0, 1, 1) && j <= gregToJdn(9999, 12, 31);
+}
+let lastJdn = null;
+const GREGORIAN_START_JDN = 2299161; // Friday 15 Oct 1582 (Gregorian); the day before is Thursday 4 Oct 1582 (Julian)
+function englishToJdn(y, m, d) {
+  const g = gregToJdn(y, m, d);
+  if (g >= GREGORIAN_START_JDN) return g;
+  const jl = julianToJdn(y, m, d);
+  return jl < GREGORIAN_START_JDN ? jl : GREGORIAN_START_JDN; // 5-14 Oct 1582 never existed
+}
+function jdnToEnglish(j) {
+  if (j < GREGORIAN_START_JDN) { const r = jdnToJulian(j); r.julian = true; return r; }
+  return jdnToGreg(j);
+}
+function isMissingEnglishDate(y, m, d) { return y === 1582 && m === 10 && d >= 5 && d <= 14; }
+
+function dateObjToJdn(dt) {
+  return gregToJdn(dt.getFullYear(), dt.getMonth() + 1, dt.getDate());
+}
+
+function describeJdn(j) {
+  const g = jdnToEnglish(j);
+  const yyyy = g.year < 0 ? `(${g.year})` : String(g.year).padStart(4, '0');
+  const mm = String(g.month).padStart(2, '0');
+  const dd = String(g.day).padStart(2, '0');
+  return {
+    gregText: `${dd}-${mm}-${yyyy}`,
+    gregNote: g.julian ? ' (Julian)' : '',
+    jul: jdnToJulian(j),
+    wk: WEEKDAYS_ML[jdnWeekday(j)],
+    h: jdnToHijri(j, hijriOffset),
+    mal: jdnToMalayalam(j)
+  };
+}
+
+function formatTodayShareText() {
+  const p = describeJdn(dateObjToJdn(new Date()));
+  return `📌 *Isha-athululoom Publication*
+🗓️ ഇന്നത്തെ തീയതി (${p.wk}):
+• English: ${p.gregText}
+• Hijri: ${p.h.day} ${HIJRI_MONTHS[p.h.month - 1]} ${p.h.year}
+• Malayalam: ${p.mal.day} ${MAL_MONTHS[p.mal.month - 1]} ${p.mal.year}`;
+}
+
+function updateTodayShareCard() {
+  const el = document.getElementById('todaySharePreview');
+  if (!el) return;
+  const p = describeJdn(dateObjToJdn(new Date()));
+  el.innerHTML = `
+    <div><b>English:</b> ${p.gregText}, ${p.wk}</div>
+    <div><b>Hijri:</b> ${p.h.day} ${HIJRI_MONTHS[p.h.month - 1]} ${p.h.year}</div>
+    <div><b>Malayalam:</b> ${p.mal.day} ${MAL_MONTHS[p.mal.month - 1]} ${p.mal.year}</div>`;
+}
+
+// opts: keepGreg / keepHijriYear / keepMalYear = do not rewrite the field the person is typing in
+function renderAllFromJdn(j, opts) {
+  opts = opts || {};
+  lastJdn = j;
+  const p = describeJdn(j);
+  if (!opts.keepGreg) document.getElementById('gregDateInput').value = p.gregText;
+  document.getElementById('gregDisplay').textContent = `${p.gregText}${p.gregNote}, ${p.wk}`;
+
+  document.getElementById('julDay').value = p.jul.day;
+  document.getElementById('julMonth').value = p.jul.month;
+  if (!opts.keepJulYear) document.getElementById('julYear').value = p.jul.year;
+  document.getElementById('julDisplay').textContent = `${p.jul.day} ${JULIAN_MONTHS[p.jul.month - 1]} ${p.jul.year}, ${p.wk}`;
+
+  document.getElementById('hijriDay').value = p.h.day;
+  document.getElementById('hijriMonth').value = p.h.month;
+  if (!opts.keepHijriYear) document.getElementById('hijriYear').value = p.h.year;
+  document.getElementById('hijriDisplay').textContent = `${p.h.day} ${HIJRI_MONTHS[p.h.month - 1]} ${p.h.year}, ${p.wk}`;
+
+  document.getElementById('malDay').value = p.mal.day;
+  document.getElementById('malMonth').value = p.mal.month;
+  if (!opts.keepMalYear) document.getElementById('malYear').value = p.mal.year;
+  document.getElementById('malDisplay').textContent = `${p.mal.day} ${MAL_MONTHS[p.mal.month - 1]} ${p.mal.year}, ${p.wk}`;
+  updateTodayShareCard();
+  if (typeof renderSky === 'function') renderSky(j);
+}
+
+function updateAllFromDate(dateObj) {
+  renderAllFromJdn(dateObjToJdn(dateObj));
+}
+
+function setToday() {
+  updateAllFromDate(new Date());
+}
+
+// returns a Julian Day Number (proleptic Gregorian) or null; years 0000-9999 are accepted
+function parseFlexibleDateString(raw) {
+  const s = (raw || '').trim();
+  let m = s.match(/^(\d{1,2})[\/-](\d{1,2})[\/-](\d{1,4})$/);
+  if (m) {
+    const d = parseInt(m[1], 10);
+    const mo = parseInt(m[2], 10);
+    const y = parseInt(m[3], 10);
+    if (mo >= 1 && mo <= 12 && d >= 1 && d <= 31) return englishToJdn(y, mo, d);
+  }
+  m = s.match(/^(\d{4})[\/-](\d{1,2})[\/-](\d{1,2})$/);
+  if (m) {
+    const y = parseInt(m[1], 10);
+    const mo = parseInt(m[2], 10);
+    const d = parseInt(m[3], 10);
+    if (mo >= 1 && mo <= 12 && d >= 1 && d <= 31) return englishToJdn(y, mo, d);
+  }
+  return null;
+}
+
+function onGregTextInput() {
+  const j = parseFlexibleDateString(document.getElementById('gregDateInput').value);
+  if (j === null || !jdnInSupportedRange(j)) return;
+  renderAllFromJdn(j, { keepGreg: true });
+}
+
+function onGregChange() {
+  const raw = (document.getElementById('gregDateInput').value || '').trim().match(/^(\d{1,2})[\/-](\d{1,2})[\/-](\d{1,4})$/);
+  if (raw && isMissingEnglishDate(+raw[3], +raw[2], +raw[1])) showToast(t('d_gap'));
+  const j = parseFlexibleDateString(document.getElementById('gregDateInput').value);
+  if (j === null || !jdnInSupportedRange(j)) return;
+  renderAllFromJdn(j);
+}
+
+function shareTextPayload(text) {
+  if (navigator.share) {
+    navigator.share({ title: 'Isha-athululoom Publication', text }).catch(() => {});
+  } else if (navigator.clipboard) {
+    navigator.clipboard.writeText(text);
+    showToast('ഷെയർ ടെക്സ്റ്റ് കോപ്പി ചെയ്തു!');
+  }
+}
+
+function shareTodayDate() {
+  shareTextPayload(formatTodayShareText());
+}
+
+function shareAllDates() {
+  const text = `English: ${document.getElementById('gregDisplay').textContent}
+Julian: ${document.getElementById('julDisplay').textContent}
+Hijri: ${document.getElementById('hijriDisplay').textContent}
+Malayalam: ${document.getElementById('malDisplay').textContent}`;
+  shareTextPayload(text);
+}
+
+function onOffsetChange() {
+  hijriOffset = parseInt(document.getElementById('hijriOffset').value, 10) || 0;
+  localStorage.setItem('isha_hijri_offset', String(hijriOffset));
+  onGregChange();
+}
+
+function onJulianManualChange() {
+  let d = parseInt(document.getElementById('julDay').value, 10) || 1;
+  const m = parseInt(document.getElementById('julMonth').value, 10) || 1;
+  const y = parseInt(document.getElementById('julYear').value, 10);
+  if (isNaN(y)) return;
+  if (Math.abs(y) > 20000) { dateOutOfRangeToast(); return; }
+  let j = julianToJdn(y, m, d);
+  while (d > 28 && jdnToJulian(j).month !== m) { d--; j = julianToJdn(y, m, d); }
+  if (!jdnInSupportedRange(j)) { dateOutOfRangeToast(); return; }
+  renderAllFromJdn(j, { keepJulYear: true });
+}
+
+function dateOutOfRangeToast() {
+  showToast(t('out_range'));
+}
+
+function onHijriManualChange() {
+  const d = parseInt(document.getElementById('hijriDay').value, 10) || 1;
+  const m = parseInt(document.getElementById('hijriMonth').value, 10) || 1;
+  const y = parseInt(document.getElementById('hijriYear').value, 10);
+  if (isNaN(y)) return;
+  if (Math.abs(y) > 20000) { dateOutOfRangeToast(); return; }
+  const j = hijriToJdn(y, m, d, hijriOffset);
+  if (!jdnInSupportedRange(j)) { dateOutOfRangeToast(); return; }
+  renderAllFromJdn(j, { keepHijriYear: true });
+}
+
+function onMalManualChange() {
+  const d = parseInt(document.getElementById('malDay').value, 10) || 1;
+  const m = parseInt(document.getElementById('malMonth').value, 10) || 1;
+  const y = parseInt(document.getElementById('malYear').value, 10);
+  if (isNaN(y)) return;
+  if (Math.abs(y) > 20000) { dateOutOfRangeToast(); return; }
+  const j = malToJdn(y, m, d);
+  if (!jdnInSupportedRange(j)) { dateOutOfRangeToast(); return; }
+  renderAllFromJdn(j, { keepMalYear: true });
+}
+
+function copyAllDates() {
+  const text = `English: ${document.getElementById('gregDisplay').textContent}
+Julian: ${document.getElementById('julDisplay').textContent}
+Hijri: ${document.getElementById('hijriDisplay').textContent}
+Malayalam: ${document.getElementById('malDisplay').textContent}`;
+  if (navigator.clipboard) navigator.clipboard.writeText(text);
+  showToast('തീയതികൾ കോപ്പി ചെയ്തു!');
+}
+
+initDateSelectors();
+initPlaylistPicker();
+applyLang();
+(function () {
+  let seen = false;
+  try { seen = sessionStorage.getItem('isha_splash') === '1'; sessionStorage.setItem('isha_splash', '1'); } catch (e) {}
+  if (seen) { hideSplash(); return; }
+  const sp = document.getElementById('splash');
+  const rest = sp && sp.querySelector('.sp-rest');
+  if (!rest) { setTimeout(hideSplash, 3000); return; }
+  let started = false;
+  const go = () => {
+    if (started) return;
+    started = true;
+    rest.style.setProperty('--rw', rest.getBoundingClientRect().width + 'px');
+    sp.classList.add('go');
+  };
+  rest.addEventListener('animationend', () => setTimeout(hideSplash, 1500));
+  try { document.fonts.load('64px Amiri', 'إشاعة العلوم').then(go, go); } catch (e) { go(); }
+  setTimeout(go, 1200);
+  setTimeout(hideSplash, 9000);
+})();
+renderKitabs();
+renderVideos();
+renderNotes();
+setToday();
+initFirebaseLiveSync();
+initAdminAuth();
+</script>
+</body>
+</html>
